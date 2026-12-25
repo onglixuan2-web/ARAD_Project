@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1556573181521386816}
   - component: {fileID: 6894814881085008280}
   - component: {fileID: 7350341351800924249}
+  - component: {fileID: 4326712790704815884}
   m_Layer: 0
   m_Name: Pellet_081
   m_TagString: Untagged
@@ -90,6 +91,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4326712790704815884
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12388227304551149}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &421715457666949467
 GameObject:
   m_ObjectHideFlags: 0
@@ -101,6 +123,7 @@ GameObject:
   - component: {fileID: 6972692335587191441}
   - component: {fileID: 3031647419001500195}
   - component: {fileID: 1889649543525110795}
+  - component: {fileID: 7947992562339103302}
   m_Layer: 0
   m_Name: Pellet_038
   m_TagString: Untagged
@@ -180,6 +203,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7947992562339103302
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 421715457666949467}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &482285983301018842
 GameObject:
   m_ObjectHideFlags: 0
@@ -191,6 +235,7 @@ GameObject:
   - component: {fileID: 9039068832175931579}
   - component: {fileID: 4034704375317904401}
   - component: {fileID: 6684917169365100676}
+  - component: {fileID: 3983897600369904952}
   m_Layer: 0
   m_Name: Pellet_083
   m_TagString: Untagged
@@ -270,6 +315,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3983897600369904952
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 482285983301018842}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &557964186898305454
 GameObject:
   m_ObjectHideFlags: 0
@@ -281,6 +347,7 @@ GameObject:
   - component: {fileID: 325719493514994075}
   - component: {fileID: 2801756865437616533}
   - component: {fileID: 8845860593445487853}
+  - component: {fileID: 5008694764329954490}
   m_Layer: 0
   m_Name: Pellet_015
   m_TagString: Untagged
@@ -360,6 +427,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5008694764329954490
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 557964186898305454}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &620501060449834654
 GameObject:
   m_ObjectHideFlags: 0
@@ -371,6 +459,7 @@ GameObject:
   - component: {fileID: 8694855961812049057}
   - component: {fileID: 8879602911893897042}
   - component: {fileID: 8601471385587483001}
+  - component: {fileID: 921475249185376268}
   m_Layer: 0
   m_Name: Pellet_050
   m_TagString: Untagged
@@ -450,6 +539,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &921475249185376268
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 620501060449834654}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &648985530869328257
 GameObject:
   m_ObjectHideFlags: 0
@@ -461,6 +571,7 @@ GameObject:
   - component: {fileID: 9090959989310104289}
   - component: {fileID: 4241523730657301543}
   - component: {fileID: 8841534511544360022}
+  - component: {fileID: 1941087651625817627}
   m_Layer: 0
   m_Name: Pellet_003
   m_TagString: Untagged
@@ -540,6 +651,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1941087651625817627
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 648985530869328257}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &690792992227276911
 GameObject:
   m_ObjectHideFlags: 0
@@ -551,6 +683,7 @@ GameObject:
   - component: {fileID: 5693456390531386995}
   - component: {fileID: 4424686457938458976}
   - component: {fileID: 2409918007328539491}
+  - component: {fileID: 2034911365501452625}
   m_Layer: 0
   m_Name: Pellet_035
   m_TagString: Untagged
@@ -630,6 +763,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2034911365501452625
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 690792992227276911}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &724033737618115303
 GameObject:
   m_ObjectHideFlags: 0
@@ -641,6 +795,7 @@ GameObject:
   - component: {fileID: 4834753628406016013}
   - component: {fileID: 6703930073253427925}
   - component: {fileID: 8591404596595501468}
+  - component: {fileID: 844600985584059299}
   m_Layer: 0
   m_Name: Pellet_002
   m_TagString: Untagged
@@ -720,6 +875,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &844600985584059299
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724033737618115303}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &751680913687417402
 GameObject:
   m_ObjectHideFlags: 0
@@ -731,6 +907,7 @@ GameObject:
   - component: {fileID: 2532169998160667537}
   - component: {fileID: 9068599036503931141}
   - component: {fileID: 3961497634451256441}
+  - component: {fileID: 3570002246632181320}
   m_Layer: 0
   m_Name: Pellet_127
   m_TagString: Untagged
@@ -810,6 +987,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3570002246632181320
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 751680913687417402}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &778561130525135993
 GameObject:
   m_ObjectHideFlags: 0
@@ -821,6 +1019,7 @@ GameObject:
   - component: {fileID: 8078385687344841766}
   - component: {fileID: 4537097690585238196}
   - component: {fileID: 1089425213229212804}
+  - component: {fileID: 5808624748690442061}
   m_Layer: 0
   m_Name: Pellet_095
   m_TagString: Untagged
@@ -900,6 +1099,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5808624748690442061
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778561130525135993}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &884605005477098541
 GameObject:
   m_ObjectHideFlags: 0
@@ -911,6 +1131,7 @@ GameObject:
   - component: {fileID: 7223944984232221092}
   - component: {fileID: 6891581444024719562}
   - component: {fileID: 556707587340392115}
+  - component: {fileID: 3701085787992607528}
   m_Layer: 0
   m_Name: Wall_GhostHouse
   m_TagString: Untagged
@@ -991,6 +1212,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &3701085787992607528
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884605005477098541}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4897445500180855725, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &893388489396779664
 GameObject:
   m_ObjectHideFlags: 0
@@ -1002,6 +1245,7 @@ GameObject:
   - component: {fileID: 289479387912266765}
   - component: {fileID: 1524499130372935086}
   - component: {fileID: 7032794341117947779}
+  - component: {fileID: 192209448338739366}
   m_Layer: 0
   m_Name: Pellet_157
   m_TagString: Untagged
@@ -1081,6 +1325,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &192209448338739366
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893388489396779664}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &900841501061167606
 GameObject:
   m_ObjectHideFlags: 0
@@ -1092,6 +1357,7 @@ GameObject:
   - component: {fileID: 7636669432160751901}
   - component: {fileID: 5511723221149836001}
   - component: {fileID: 477190666139907542}
+  - component: {fileID: 4502558712346761347}
   m_Layer: 0
   m_Name: Pellet_016
   m_TagString: Untagged
@@ -1171,6 +1437,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4502558712346761347
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900841501061167606}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &908967999345104086
 GameObject:
   m_ObjectHideFlags: 0
@@ -1182,6 +1469,7 @@ GameObject:
   - component: {fileID: 2512490893237143123}
   - component: {fileID: 4493116005924502794}
   - component: {fileID: 8648299161597071433}
+  - component: {fileID: 4392275970086316941}
   m_Layer: 0
   m_Name: Pellet_048
   m_TagString: Untagged
@@ -1261,6 +1549,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4392275970086316941
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 908967999345104086}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &926086099102479203
 GameObject:
   m_ObjectHideFlags: 0
@@ -1272,6 +1581,7 @@ GameObject:
   - component: {fileID: 8172862149208503070}
   - component: {fileID: 7871133742615966080}
   - component: {fileID: 4271022763094174439}
+  - component: {fileID: 7234735593209401741}
   m_Layer: 0
   m_Name: Pellet_099
   m_TagString: Untagged
@@ -1351,6 +1661,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7234735593209401741
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 926086099102479203}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &932680508067490965
 GameObject:
   m_ObjectHideFlags: 0
@@ -1362,6 +1693,7 @@ GameObject:
   - component: {fileID: 5657363295858571862}
   - component: {fileID: 1068855187707788522}
   - component: {fileID: 762214558900800532}
+  - component: {fileID: 12932891918518533}
   m_Layer: 0
   m_Name: Wall_12
   m_TagString: Untagged
@@ -1442,6 +1774,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &12932891918518533
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932680508067490965}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3682828990800837627, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &1043889893955397908
 GameObject:
   m_ObjectHideFlags: 0
@@ -1453,6 +1807,7 @@ GameObject:
   - component: {fileID: 502051390669879069}
   - component: {fileID: 354403973613604169}
   - component: {fileID: 8204747218610547110}
+  - component: {fileID: 3100397307609305286}
   m_Layer: 0
   m_Name: Pellet_056
   m_TagString: Untagged
@@ -1532,6 +1887,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3100397307609305286
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1043889893955397908}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1073609570006128334
 GameObject:
   m_ObjectHideFlags: 0
@@ -1543,6 +1919,7 @@ GameObject:
   - component: {fileID: 4867855676157395450}
   - component: {fileID: 8373244112336850886}
   - component: {fileID: 1622080998846316008}
+  - component: {fileID: 9210276657313938055}
   m_Layer: 0
   m_Name: Pellet_067
   m_TagString: Untagged
@@ -1622,6 +1999,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &9210276657313938055
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1073609570006128334}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1081080015427726267
 GameObject:
   m_ObjectHideFlags: 0
@@ -1633,6 +2031,7 @@ GameObject:
   - component: {fileID: 5756925809095896105}
   - component: {fileID: 1179317553172704403}
   - component: {fileID: 1161689888816628162}
+  - component: {fileID: 3479781295060699804}
   m_Layer: 0
   m_Name: Pellet_078
   m_TagString: Untagged
@@ -1712,6 +2111,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3479781295060699804
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081080015427726267}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1157509001257652986
 GameObject:
   m_ObjectHideFlags: 0
@@ -1723,6 +2143,7 @@ GameObject:
   - component: {fileID: 7097952129126797326}
   - component: {fileID: 5419199575406958227}
   - component: {fileID: 6818188180579564859}
+  - component: {fileID: 149436734522298519}
   m_Layer: 0
   m_Name: Pellet_030
   m_TagString: Untagged
@@ -1802,6 +2223,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &149436734522298519
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1157509001257652986}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1268631183831903476
 GameObject:
   m_ObjectHideFlags: 0
@@ -1813,6 +2255,7 @@ GameObject:
   - component: {fileID: 9064126497342812519}
   - component: {fileID: 4659673890205161306}
   - component: {fileID: 4488232894209093486}
+  - component: {fileID: 8036919509598484866}
   m_Layer: 0
   m_Name: Pellet_007
   m_TagString: Untagged
@@ -1892,6 +2335,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8036919509598484866
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1268631183831903476}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1351726477306652031
 GameObject:
   m_ObjectHideFlags: 0
@@ -1903,6 +2367,7 @@ GameObject:
   - component: {fileID: 6798569572073419210}
   - component: {fileID: 7247799890006686697}
   - component: {fileID: 7080577126254483330}
+  - component: {fileID: 2088325915128077643}
   m_Layer: 0
   m_Name: Pellet_024
   m_TagString: Untagged
@@ -1982,6 +2447,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2088325915128077643
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351726477306652031}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1444853687694228843
 GameObject:
   m_ObjectHideFlags: 0
@@ -1993,6 +2479,7 @@ GameObject:
   - component: {fileID: 6656615873790423052}
   - component: {fileID: 1028812673405264170}
   - component: {fileID: 2769225997236900302}
+  - component: {fileID: 5232435270052875971}
   m_Layer: 0
   m_Name: Pellet_113
   m_TagString: Untagged
@@ -2072,6 +2559,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5232435270052875971
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1444853687694228843}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1502722501844935013
 GameObject:
   m_ObjectHideFlags: 0
@@ -2083,6 +2591,7 @@ GameObject:
   - component: {fileID: 5888471872364079214}
   - component: {fileID: 8019011030061497230}
   - component: {fileID: 686573144811948901}
+  - component: {fileID: 4506890066484455092}
   m_Layer: 0
   m_Name: Pellet_159
   m_TagString: Untagged
@@ -2162,6 +2671,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4506890066484455092
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502722501844935013}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1545077570288577715
 GameObject:
   m_ObjectHideFlags: 0
@@ -2173,6 +2703,7 @@ GameObject:
   - component: {fileID: 6141100606734628919}
   - component: {fileID: 2164375988366054392}
   - component: {fileID: 7188339820446899060}
+  - component: {fileID: 6977957530069946477}
   m_Layer: 0
   m_Name: Pellet_163
   m_TagString: Untagged
@@ -2252,6 +2783,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6977957530069946477
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1545077570288577715}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1574010059391514730
 GameObject:
   m_ObjectHideFlags: 0
@@ -2263,6 +2815,7 @@ GameObject:
   - component: {fileID: 4399451355916993732}
   - component: {fileID: 4109735816488089296}
   - component: {fileID: 3803984503938185401}
+  - component: {fileID: 1303989415349029218}
   m_Layer: 0
   m_Name: Pellet_087
   m_TagString: Untagged
@@ -2342,6 +2895,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1303989415349029218
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1574010059391514730}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1589309856197392059
 GameObject:
   m_ObjectHideFlags: 0
@@ -2353,6 +2927,7 @@ GameObject:
   - component: {fileID: 7414305564163022365}
   - component: {fileID: 2643071476304900161}
   - component: {fileID: 5514323103763227486}
+  - component: {fileID: 7583452731782143981}
   m_Layer: 0
   m_Name: Wall_06_Right
   m_TagString: Untagged
@@ -2433,6 +3008,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &7583452731782143981
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1589309856197392059}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -406024126669079885, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &1648397725607921414
 GameObject:
   m_ObjectHideFlags: 0
@@ -2444,6 +3041,7 @@ GameObject:
   - component: {fileID: 224170303389388763}
   - component: {fileID: 1334288432276646179}
   - component: {fileID: 7021852232191046404}
+  - component: {fileID: 1571795183460496447}
   m_Layer: 0
   m_Name: Pellet_084
   m_TagString: Untagged
@@ -2523,6 +3121,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1571795183460496447
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1648397725607921414}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1758158260350131925
 GameObject:
   m_ObjectHideFlags: 0
@@ -2534,6 +3153,7 @@ GameObject:
   - component: {fileID: 2634610861476552462}
   - component: {fileID: 1054249840198985107}
   - component: {fileID: 8719811430083183626}
+  - component: {fileID: 584336012202416711}
   m_Layer: 0
   m_Name: Wall_11_Left
   m_TagString: Untagged
@@ -2614,6 +3234,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &584336012202416711
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1758158260350131925}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1706094131585493331, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &1777210755727721421
 GameObject:
   m_ObjectHideFlags: 0
@@ -2715,6 +3357,7 @@ GameObject:
   - component: {fileID: 1908974135359481802}
   - component: {fileID: 6321315359320490367}
   - component: {fileID: 3701399768435543596}
+  - component: {fileID: 4747541132586479519}
   m_Layer: 0
   m_Name: Wall_10_Right
   m_TagString: Untagged
@@ -2795,6 +3438,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &4747541132586479519
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1863701634163421793}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5330148266803985121, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &1864087222849824102
 GameObject:
   m_ObjectHideFlags: 0
@@ -2806,6 +3471,7 @@ GameObject:
   - component: {fileID: 6188766292994060021}
   - component: {fileID: 462252233754713995}
   - component: {fileID: 6910208256551453955}
+  - component: {fileID: 7559795369403834170}
   m_Layer: 0
   m_Name: Pellet_140
   m_TagString: Untagged
@@ -2885,6 +3551,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7559795369403834170
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1864087222849824102}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1887026413432832931
 GameObject:
   m_ObjectHideFlags: 0
@@ -2896,6 +3583,7 @@ GameObject:
   - component: {fileID: 2112137207204513906}
   - component: {fileID: 7665428781308311721}
   - component: {fileID: 7768466592371780135}
+  - component: {fileID: 2865580401473527697}
   m_Layer: 0
   m_Name: Pellet_037
   m_TagString: Untagged
@@ -2975,6 +3663,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2865580401473527697
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887026413432832931}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &1917473352720602818
 GameObject:
   m_ObjectHideFlags: 0
@@ -2986,6 +3695,7 @@ GameObject:
   - component: {fileID: 5777831465432040366}
   - component: {fileID: 9124128174320170348}
   - component: {fileID: 4372277512896900275}
+  - component: {fileID: 8323176061194702091}
   m_Layer: 0
   m_Name: Pellet_126
   m_TagString: Untagged
@@ -3065,6 +3775,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8323176061194702091
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1917473352720602818}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2072045099000409715
 GameObject:
   m_ObjectHideFlags: 0
@@ -3076,6 +3807,7 @@ GameObject:
   - component: {fileID: 2119858315170450790}
   - component: {fileID: 7972058957920746355}
   - component: {fileID: 3388578260426457794}
+  - component: {fileID: 8186799358328209836}
   m_Layer: 0
   m_Name: Pellet_077
   m_TagString: Untagged
@@ -3155,6 +3887,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8186799358328209836
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2072045099000409715}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2088279594756526873
 GameObject:
   m_ObjectHideFlags: 0
@@ -3166,6 +3919,7 @@ GameObject:
   - component: {fileID: 814670215749316137}
   - component: {fileID: 8507974343623037014}
   - component: {fileID: 7219101339452287393}
+  - component: {fileID: 7714811310970002491}
   m_Layer: 0
   m_Name: Pellet_023
   m_TagString: Untagged
@@ -3245,6 +3999,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7714811310970002491
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2088279594756526873}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2090278040738025587
 GameObject:
   m_ObjectHideFlags: 0
@@ -3256,6 +4031,7 @@ GameObject:
   - component: {fileID: 6903116334106644802}
   - component: {fileID: 4996634920091661037}
   - component: {fileID: 3839496569156547491}
+  - component: {fileID: 5228066767209887020}
   m_Layer: 0
   m_Name: Pellet_096
   m_TagString: Untagged
@@ -3335,6 +4111,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5228066767209887020
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090278040738025587}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2106404151101176620
 GameObject:
   m_ObjectHideFlags: 0
@@ -3437,6 +4234,7 @@ GameObject:
   - component: {fileID: 3784146471947214560}
   - component: {fileID: 1751205237831658077}
   - component: {fileID: 1874548449597990748}
+  - component: {fileID: 6991244276957249238}
   m_Layer: 0
   m_Name: Pellet_133
   m_TagString: Untagged
@@ -3516,6 +4314,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6991244276957249238
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2109773006764058862}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2142197662302521374
 GameObject:
   m_ObjectHideFlags: 0
@@ -3527,6 +4346,7 @@ GameObject:
   - component: {fileID: 4329332605780989973}
   - component: {fileID: 8903390817570481041}
   - component: {fileID: 6540368851079393964}
+  - component: {fileID: 4006271477108637640}
   m_Layer: 0
   m_Name: Pellet_160
   m_TagString: Untagged
@@ -3606,6 +4426,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4006271477108637640
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2142197662302521374}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2177144252102613871
 GameObject:
   m_ObjectHideFlags: 0
@@ -3708,6 +4549,7 @@ GameObject:
   - component: {fileID: 4382794544119481765}
   - component: {fileID: 5894824985526141290}
   - component: {fileID: 3574103200306431575}
+  - component: {fileID: 2339061321954293076}
   m_Layer: 0
   m_Name: Wall_08_Left
   m_TagString: Untagged
@@ -3788,6 +4630,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &2339061321954293076
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2215589392134608153}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2784601318033283323, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &2291316813302114785
 GameObject:
   m_ObjectHideFlags: 0
@@ -3799,6 +4663,7 @@ GameObject:
   - component: {fileID: 8584929475494025439}
   - component: {fileID: 8975256414955021817}
   - component: {fileID: 7234164991222897160}
+  - component: {fileID: 4819949187048283592}
   m_Layer: 0
   m_Name: Pellet_009
   m_TagString: Untagged
@@ -3878,6 +4743,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4819949187048283592
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2291316813302114785}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2304346062486583025
 GameObject:
   m_ObjectHideFlags: 0
@@ -3889,6 +4775,7 @@ GameObject:
   - component: {fileID: 983753721195361568}
   - component: {fileID: 5770542740889669697}
   - component: {fileID: 3286164197422093323}
+  - component: {fileID: 3962177142865654279}
   m_Layer: 0
   m_Name: Pellet_033
   m_TagString: Untagged
@@ -3968,6 +4855,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3962177142865654279
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2304346062486583025}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2327117162612583190
 GameObject:
   m_ObjectHideFlags: 0
@@ -3979,8 +4887,9 @@ GameObject:
   - component: {fileID: 7139858077920270275}
   - component: {fileID: 2141075804541521378}
   - component: {fileID: 7188046609204808698}
+  - component: {fileID: 6659564525880675305}
   m_Layer: 0
-  m_Name: Pellet_001
+  m_Name: Power Pellet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3996,7 +4905,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -29.700003, y: 0, z: 29.700003}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3428763409833548005}
@@ -4058,6 +4967,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6659564525880675305
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2327117162612583190}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2434425990993666121
 GameObject:
   m_ObjectHideFlags: 0
@@ -4069,6 +4999,7 @@ GameObject:
   - component: {fileID: 1809920853825230355}
   - component: {fileID: 4355218759011746317}
   - component: {fileID: 215613584911036075}
+  - component: {fileID: 4951048024253280695}
   m_Layer: 0
   m_Name: Wall_02_Right
   m_TagString: Untagged
@@ -4149,6 +5080,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &4951048024253280695
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2434425990993666121}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 9071349429542782787, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &2443314179865750806
 GameObject:
   m_ObjectHideFlags: 0
@@ -4160,6 +5113,7 @@ GameObject:
   - component: {fileID: 4503192842492465875}
   - component: {fileID: 7059566037031872220}
   - component: {fileID: 1978958392780733275}
+  - component: {fileID: 4402413459181893299}
   m_Layer: 0
   m_Name: Pellet_092
   m_TagString: Untagged
@@ -4239,6 +5193,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4402413459181893299
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2443314179865750806}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2520316631388600273
 GameObject:
   m_ObjectHideFlags: 0
@@ -4250,6 +5225,9 @@ GameObject:
   - component: {fileID: 7528728615880765958}
   - component: {fileID: 7693381179872972893}
   - component: {fileID: 5737304686135705537}
+  - component: {fileID: 4823953364540344979}
+  - component: {fileID: 4362096842927435251}
+  - component: {fileID: 4844694566921412434}
   m_Layer: 0
   m_Name: PacMan
   m_TagString: Untagged
@@ -4330,6 +5308,71 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!54 &4823953364540344979
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2520316631388600273}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 1
+--- !u!135 &4362096842927435251
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2520316631388600273}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 1.4008255
+  m_Center: {x: -0.00000023841858, y: 1.158427, z: -0.00000023841858}
+--- !u!114 &4844694566921412434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2520316631388600273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da8b95debadbbbc46bd86cdc849d7323, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PacManJoystickMovement
+  moveAction: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  mazeRoot: {fileID: 0}
+  moveSpeed: 3
+  turnSpeed: 12
+  invertControls: 0
 --- !u!1 &2523872760266969979
 GameObject:
   m_ObjectHideFlags: 0
@@ -4432,6 +5475,7 @@ GameObject:
   - component: {fileID: 7220838602715524018}
   - component: {fileID: 7688167040930083007}
   - component: {fileID: 6984601258726697602}
+  - component: {fileID: 4972061327618238727}
   m_Layer: 0
   m_Name: Pellet_154
   m_TagString: Untagged
@@ -4511,6 +5555,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4972061327618238727
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2538842494466766092}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2618989893801734941
 GameObject:
   m_ObjectHideFlags: 0
@@ -4522,6 +5587,7 @@ GameObject:
   - component: {fileID: 7481884974488457214}
   - component: {fileID: 4189475971821401457}
   - component: {fileID: 6310625200085759324}
+  - component: {fileID: 7716728044161630478}
   m_Layer: 0
   m_Name: Pellet_073
   m_TagString: Untagged
@@ -4601,6 +5667,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7716728044161630478
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2618989893801734941}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2660755418018362741
 GameObject:
   m_ObjectHideFlags: 0
@@ -4612,6 +5699,7 @@ GameObject:
   - component: {fileID: 8704911751363682363}
   - component: {fileID: 5097930938166177042}
   - component: {fileID: 3089522842773761015}
+  - component: {fileID: 441782865047731056}
   m_Layer: 0
   m_Name: Pellet_135
   m_TagString: Untagged
@@ -4691,6 +5779,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &441782865047731056
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2660755418018362741}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2703155419129461121
 GameObject:
   m_ObjectHideFlags: 0
@@ -4702,6 +5811,7 @@ GameObject:
   - component: {fileID: 6078440674095691703}
   - component: {fileID: 3905852392333797752}
   - component: {fileID: 387250669351631549}
+  - component: {fileID: 3123180361121565890}
   m_Layer: 0
   m_Name: Pellet_047
   m_TagString: Untagged
@@ -4781,6 +5891,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3123180361121565890
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2703155419129461121}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2725143641772612164
 GameObject:
   m_ObjectHideFlags: 0
@@ -4792,6 +5923,7 @@ GameObject:
   - component: {fileID: 4091919164264588932}
   - component: {fileID: 7160253112363132177}
   - component: {fileID: 1416009204704384680}
+  - component: {fileID: 2441452029086851543}
   m_Layer: 0
   m_Name: Pellet_022
   m_TagString: Untagged
@@ -4871,6 +6003,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2441452029086851543
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2725143641772612164}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2743596112100962707
 GameObject:
   m_ObjectHideFlags: 0
@@ -4882,6 +6035,7 @@ GameObject:
   - component: {fileID: 6901038562848433667}
   - component: {fileID: 5244438390787124044}
   - component: {fileID: 6136224987493093061}
+  - component: {fileID: 986988756008467509}
   m_Layer: 0
   m_Name: Pellet_082
   m_TagString: Untagged
@@ -4961,6 +6115,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &986988756008467509
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2743596112100962707}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2771494887579079171
 GameObject:
   m_ObjectHideFlags: 0
@@ -4972,6 +6147,7 @@ GameObject:
   - component: {fileID: 5863681592915142189}
   - component: {fileID: 7046376890597372418}
   - component: {fileID: 8338467094314740400}
+  - component: {fileID: 3289826012826632382}
   m_Layer: 0
   m_Name: Pellet_049
   m_TagString: Untagged
@@ -5051,6 +6227,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3289826012826632382
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2771494887579079171}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2877298971113265474
 GameObject:
   m_ObjectHideFlags: 0
@@ -5062,6 +6259,7 @@ GameObject:
   - component: {fileID: 3831225704627460888}
   - component: {fileID: 2040989376042074183}
   - component: {fileID: 8172270224192785366}
+  - component: {fileID: 7349820399623416806}
   m_Layer: 0
   m_Name: Pellet_146
   m_TagString: Untagged
@@ -5141,6 +6339,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7349820399623416806
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2877298971113265474}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2945501400877114826
 GameObject:
   m_ObjectHideFlags: 0
@@ -5152,6 +6371,7 @@ GameObject:
   - component: {fileID: 8208161610367628817}
   - component: {fileID: 6383565197635164180}
   - component: {fileID: 9024612319814216159}
+  - component: {fileID: 2291210795576825659}
   m_Layer: 0
   m_Name: Pellet_118
   m_TagString: Untagged
@@ -5231,6 +6451,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2291210795576825659
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2945501400877114826}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2983177748146144268
 GameObject:
   m_ObjectHideFlags: 0
@@ -5242,6 +6483,7 @@ GameObject:
   - component: {fileID: 6098295632275955056}
   - component: {fileID: 6584554784557801332}
   - component: {fileID: 8550119245678352351}
+  - component: {fileID: 2796927182490783343}
   m_Layer: 0
   m_Name: Pellet_125
   m_TagString: Untagged
@@ -5321,6 +6563,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2796927182490783343
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2983177748146144268}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &2997230906400574118
 GameObject:
   m_ObjectHideFlags: 0
@@ -5332,6 +6595,7 @@ GameObject:
   - component: {fileID: 1537250263722353053}
   - component: {fileID: 3969178667965872006}
   - component: {fileID: 3784515259197379735}
+  - component: {fileID: 5599442443088999427}
   m_Layer: 0
   m_Name: Pellet_065
   m_TagString: Untagged
@@ -5411,6 +6675,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5599442443088999427
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2997230906400574118}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3052906210200018191
 GameObject:
   m_ObjectHideFlags: 0
@@ -5422,6 +6707,7 @@ GameObject:
   - component: {fileID: 8210473036532003580}
   - component: {fileID: 1638491429037033147}
   - component: {fileID: 8205741965306696773}
+  - component: {fileID: 2056201061403308366}
   m_Layer: 0
   m_Name: Pellet_066
   m_TagString: Untagged
@@ -5501,6 +6787,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2056201061403308366
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3052906210200018191}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3062582409522438461
 GameObject:
   m_ObjectHideFlags: 0
@@ -5512,6 +6819,7 @@ GameObject:
   - component: {fileID: 2484544520329100009}
   - component: {fileID: 8295912509809950505}
   - component: {fileID: 3458753639684132280}
+  - component: {fileID: 4302560760109776427}
   m_Layer: 0
   m_Name: Pellet_043
   m_TagString: Untagged
@@ -5591,6 +6899,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4302560760109776427
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3062582409522438461}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3073880544951675606
 GameObject:
   m_ObjectHideFlags: 0
@@ -5625,7 +6954,6 @@ Transform:
   - {fileID: 4389488201907622145}
   - {fileID: 7999859965682651216}
   - {fileID: 7528728615880765958}
-  - {fileID: 7139858077920270275}
   - {fileID: 4834753628406016013}
   - {fileID: 9090959989310104289}
   - {fileID: 9158824499696781826}
@@ -5642,7 +6970,6 @@ Transform:
   - {fileID: 325719493514994075}
   - {fileID: 7636669432160751901}
   - {fileID: 6221609841981083177}
-  - {fileID: 2066680592833917487}
   - {fileID: 6054351711956173907}
   - {fileID: 2888294226773562262}
   - {fileID: 4909889582927413473}
@@ -5772,7 +7099,6 @@ Transform:
   - {fileID: 3507598088104513211}
   - {fileID: 3831225704627460888}
   - {fileID: 6984044097703146794}
-  - {fileID: 458710588174093291}
   - {fileID: 5981460945438527999}
   - {fileID: 2408880612949000609}
   - {fileID: 5819988826840316388}
@@ -5788,6 +7114,9 @@ Transform:
   - {fileID: 8524180044165708897}
   - {fileID: 2947514771599725571}
   - {fileID: 6141100606734628919}
+  - {fileID: 7139858077920270275}
+  - {fileID: 2066680592833917487}
+  - {fileID: 458710588174093291}
   - {fileID: 7086780720432740672}
   - {fileID: 279649731360914286}
   - {fileID: 4955486842948601598}
@@ -5826,6 +7155,7 @@ GameObject:
   - component: {fileID: 7084331859569349833}
   - component: {fileID: 383997654062989535}
   - component: {fileID: 1397900388686705414}
+  - component: {fileID: 7400634780331330676}
   m_Layer: 0
   m_Name: Pellet_074
   m_TagString: Untagged
@@ -5905,6 +7235,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7400634780331330676
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3103785819719822764}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3104185877455343421
 GameObject:
   m_ObjectHideFlags: 0
@@ -5916,6 +7267,7 @@ GameObject:
   - component: {fileID: 3755900207513835192}
   - component: {fileID: 6481890039872998338}
   - component: {fileID: 6487963026236213840}
+  - component: {fileID: 56474163716786365}
   m_Layer: 0
   m_Name: Pellet_132
   m_TagString: Untagged
@@ -5995,6 +7347,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &56474163716786365
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104185877455343421}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3158832176730279849
 GameObject:
   m_ObjectHideFlags: 0
@@ -6006,6 +7379,7 @@ GameObject:
   - component: {fileID: 3204875691455046580}
   - component: {fileID: 779601810245983491}
   - component: {fileID: 4178027064344050226}
+  - component: {fileID: 3541209779947554067}
   m_Layer: 0
   m_Name: Pellet_032
   m_TagString: Untagged
@@ -6085,6 +7459,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3541209779947554067
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3158832176730279849}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3243261229607206337
 GameObject:
   m_ObjectHideFlags: 0
@@ -6096,6 +7491,7 @@ GameObject:
   - component: {fileID: 6911641494990164563}
   - component: {fileID: 5009780262683646815}
   - component: {fileID: 2865208089613693618}
+  - component: {fileID: 1878825996871900950}
   m_Layer: 0
   m_Name: Pellet_106
   m_TagString: Untagged
@@ -6175,6 +7571,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1878825996871900950
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3243261229607206337}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3249183102000444573
 GameObject:
   m_ObjectHideFlags: 0
@@ -6186,6 +7603,7 @@ GameObject:
   - component: {fileID: 6322560037846520904}
   - component: {fileID: 3511606696060532217}
   - component: {fileID: 7781255292464170261}
+  - component: {fileID: 1510228367647591344}
   m_Layer: 0
   m_Name: Pellet_136
   m_TagString: Untagged
@@ -6265,6 +7683,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1510228367647591344
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3249183102000444573}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3297833749975402110
 GameObject:
   m_ObjectHideFlags: 0
@@ -6276,6 +7715,7 @@ GameObject:
   - component: {fileID: 4727913398264031747}
   - component: {fileID: 2814604121219477216}
   - component: {fileID: 754426394702067697}
+  - component: {fileID: 1916653917081784455}
   m_Layer: 0
   m_Name: Pellet_144
   m_TagString: Untagged
@@ -6355,6 +7795,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1916653917081784455
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3297833749975402110}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3554619779514059581
 GameObject:
   m_ObjectHideFlags: 0
@@ -6366,6 +7827,7 @@ GameObject:
   - component: {fileID: 3186163096285552781}
   - component: {fileID: 7750825612757238328}
   - component: {fileID: 6084689541270987181}
+  - component: {fileID: 3656121011070754413}
   m_Layer: 0
   m_Name: Pellet_057
   m_TagString: Untagged
@@ -6445,6 +7907,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3656121011070754413
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3554619779514059581}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3611043799531121914
 GameObject:
   m_ObjectHideFlags: 0
@@ -6547,6 +8030,7 @@ GameObject:
   - component: {fileID: 2408880612949000609}
   - component: {fileID: 6891550169709888009}
   - component: {fileID: 1795137640172825881}
+  - component: {fileID: 6238218229320564715}
   m_Layer: 0
   m_Name: Pellet_150
   m_TagString: Untagged
@@ -6626,6 +8110,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6238218229320564715
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3615983395011258175}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3621259143292683691
 GameObject:
   m_ObjectHideFlags: 0
@@ -6637,6 +8142,7 @@ GameObject:
   - component: {fileID: 4889974735652096840}
   - component: {fileID: 2284709195031679336}
   - component: {fileID: 6225229425854169953}
+  - component: {fileID: 3577826819069821427}
   m_Layer: 0
   m_Name: Pellet_046
   m_TagString: Untagged
@@ -6716,6 +8222,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3577826819069821427
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3621259143292683691}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3633987695175239244
 GameObject:
   m_ObjectHideFlags: 0
@@ -6727,6 +8254,7 @@ GameObject:
   - component: {fileID: 4278935585067630384}
   - component: {fileID: 3041984588863734321}
   - component: {fileID: 8796223622665684170}
+  - component: {fileID: 6280292051383134435}
   m_Layer: 0
   m_Name: Pellet_013
   m_TagString: Untagged
@@ -6806,6 +8334,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6280292051383134435
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3633987695175239244}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3658733056744157095
 GameObject:
   m_ObjectHideFlags: 0
@@ -6817,6 +8366,7 @@ GameObject:
   - component: {fileID: 8811692374674034686}
   - component: {fileID: 5171185337135802658}
   - component: {fileID: 5662256187822661395}
+  - component: {fileID: 1961008304345336753}
   m_Layer: 0
   m_Name: Pellet_110
   m_TagString: Untagged
@@ -6896,6 +8446,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1961008304345336753
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3658733056744157095}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3679028411991522615
 GameObject:
   m_ObjectHideFlags: 0
@@ -6907,6 +8478,7 @@ GameObject:
   - component: {fileID: 4835706454573584919}
   - component: {fileID: 1288891869876513821}
   - component: {fileID: 3885542797618903190}
+  - component: {fileID: 8649551649376619065}
   m_Layer: 0
   m_Name: Pellet_094
   m_TagString: Untagged
@@ -6986,6 +8558,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8649551649376619065
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3679028411991522615}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3707409136533437805
 GameObject:
   m_ObjectHideFlags: 0
@@ -6997,6 +8590,7 @@ GameObject:
   - component: {fileID: 4644526501092712632}
   - component: {fileID: 2213948419194873716}
   - component: {fileID: 1177023566143816480}
+  - component: {fileID: 2395938872245574931}
   m_Layer: 0
   m_Name: Pellet_026
   m_TagString: Untagged
@@ -7076,6 +8670,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2395938872245574931
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3707409136533437805}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3734310975828331691
 GameObject:
   m_ObjectHideFlags: 0
@@ -7087,6 +8702,7 @@ GameObject:
   - component: {fileID: 7992524708250505548}
   - component: {fileID: 1854098115924734369}
   - component: {fileID: 937272271994956663}
+  - component: {fileID: 6905413515108938113}
   m_Layer: 0
   m_Name: Pellet_008
   m_TagString: Untagged
@@ -7166,6 +8782,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6905413515108938113
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3734310975828331691}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3760636451826522063
 GameObject:
   m_ObjectHideFlags: 0
@@ -7177,8 +8814,9 @@ GameObject:
   - component: {fileID: 458710588174093291}
   - component: {fileID: 5324202273955795998}
   - component: {fileID: 618736748519374753}
+  - component: {fileID: 3699208098558968253}
   m_Layer: 0
-  m_Name: Pellet_148
+  m_Name: Power Pellet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7194,7 +8832,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -29.700003, y: 0, z: -29.700003}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3428763409833548005}
@@ -7256,6 +8894,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3699208098558968253
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3760636451826522063}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3790156826797895058
 GameObject:
   m_ObjectHideFlags: 0
@@ -7267,6 +8926,7 @@ GameObject:
   - component: {fileID: 2487189870073387051}
   - component: {fileID: 2951977944440329021}
   - component: {fileID: 6562776056586833028}
+  - component: {fileID: 2314514964917288532}
   m_Layer: 0
   m_Name: Pellet_122
   m_TagString: Untagged
@@ -7346,6 +9006,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2314514964917288532
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790156826797895058}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3806881681838894747
 GameObject:
   m_ObjectHideFlags: 0
@@ -7357,6 +9038,7 @@ GameObject:
   - component: {fileID: 3922883646107968544}
   - component: {fileID: 6856640496114926973}
   - component: {fileID: 3617440774306171957}
+  - component: {fileID: 4069809694233343179}
   m_Layer: 0
   m_Name: Pellet_090
   m_TagString: Untagged
@@ -7436,6 +9118,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4069809694233343179
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3806881681838894747}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &3876632500708500269
 GameObject:
   m_ObjectHideFlags: 0
@@ -7447,6 +9150,7 @@ GameObject:
   - component: {fileID: 1814804464449722019}
   - component: {fileID: 4740492988223353310}
   - component: {fileID: 5574805562314838937}
+  - component: {fileID: 6965401378530590898}
   m_Layer: 0
   m_Name: Wall_09
   m_TagString: Untagged
@@ -7527,6 +9231,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &6965401378530590898
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3876632500708500269}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4661324951256142542, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &3893371826462728917
 GameObject:
   m_ObjectHideFlags: 0
@@ -7538,6 +9264,7 @@ GameObject:
   - component: {fileID: 4360439838127599431}
   - component: {fileID: 6248887570243180459}
   - component: {fileID: 4517502298725847137}
+  - component: {fileID: 392995890589784564}
   m_Layer: 0
   m_Name: Pellet_101
   m_TagString: Untagged
@@ -7617,6 +9344,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &392995890589784564
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3893371826462728917}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4025760074486279338
 GameObject:
   m_ObjectHideFlags: 0
@@ -7628,6 +9376,7 @@ GameObject:
   - component: {fileID: 2947514771599725571}
   - component: {fileID: 3930456016884282283}
   - component: {fileID: 6248060496505031731}
+  - component: {fileID: 7939670957564295705}
   m_Layer: 0
   m_Name: Pellet_162
   m_TagString: Untagged
@@ -7707,6 +9456,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7939670957564295705
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4025760074486279338}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4029326204639451446
 GameObject:
   m_ObjectHideFlags: 0
@@ -7718,6 +9488,7 @@ GameObject:
   - component: {fileID: 2888294226773562262}
   - component: {fileID: 1041546292021924996}
   - component: {fileID: 1387884928639372000}
+  - component: {fileID: 2220999122022583223}
   m_Layer: 0
   m_Name: Pellet_020
   m_TagString: Untagged
@@ -7797,6 +9568,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2220999122022583223
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4029326204639451446}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4084980107319639278
 GameObject:
   m_ObjectHideFlags: 0
@@ -7808,6 +9600,7 @@ GameObject:
   - component: {fileID: 5488709041675800743}
   - component: {fileID: 4512577889720257311}
   - component: {fileID: 597037025593370884}
+  - component: {fileID: 8090132893937135446}
   m_Layer: 0
   m_Name: Wall_08_Right
   m_TagString: Untagged
@@ -7888,6 +9681,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &8090132893937135446
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4084980107319639278}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6789908371272048457, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &4166833978856324425
 GameObject:
   m_ObjectHideFlags: 0
@@ -7899,6 +9714,7 @@ GameObject:
   - component: {fileID: 8890225296006783984}
   - component: {fileID: 4634378637488081895}
   - component: {fileID: 7123791269068982114}
+  - component: {fileID: 4347398994990002687}
   m_Layer: 0
   m_Name: Pellet_042
   m_TagString: Untagged
@@ -7978,6 +9794,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4347398994990002687
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4166833978856324425}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4238083498957842826
 GameObject:
   m_ObjectHideFlags: 0
@@ -7989,6 +9826,7 @@ GameObject:
   - component: {fileID: 4722763792396685982}
   - component: {fileID: 2602395366929527356}
   - component: {fileID: 5075556023353073790}
+  - component: {fileID: 3273681742010501679}
   m_Layer: 0
   m_Name: Pellet_139
   m_TagString: Untagged
@@ -8068,6 +9906,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3273681742010501679
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4238083498957842826}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4261656703958980591
 GameObject:
   m_ObjectHideFlags: 0
@@ -8079,6 +9938,7 @@ GameObject:
   - component: {fileID: 5981460945438527999}
   - component: {fileID: 8255383315691863729}
   - component: {fileID: 4640264062014199246}
+  - component: {fileID: 4798997227321654719}
   m_Layer: 0
   m_Name: Pellet_149
   m_TagString: Untagged
@@ -8158,6 +10018,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4798997227321654719
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4261656703958980591}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4265783855827106380
 GameObject:
   m_ObjectHideFlags: 0
@@ -8169,6 +10050,7 @@ GameObject:
   - component: {fileID: 774775643283715627}
   - component: {fileID: 1531952510736115599}
   - component: {fileID: 1264702292320432572}
+  - component: {fileID: 6141489485543749924}
   m_Layer: 0
   m_Name: Pellet_058
   m_TagString: Untagged
@@ -8248,6 +10130,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6141489485543749924
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4265783855827106380}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4351788601608774197
 GameObject:
   m_ObjectHideFlags: 0
@@ -8259,6 +10162,7 @@ GameObject:
   - component: {fileID: 5649946977974925023}
   - component: {fileID: 7224996515836633914}
   - component: {fileID: 2784900559343711240}
+  - component: {fileID: 1207829536342685270}
   m_Layer: 0
   m_Name: Pellet_128
   m_TagString: Untagged
@@ -8338,6 +10242,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1207829536342685270
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4351788601608774197}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4364635233089029741
 GameObject:
   m_ObjectHideFlags: 0
@@ -8349,6 +10274,7 @@ GameObject:
   - component: {fileID: 1395485619580362334}
   - component: {fileID: 3069366925504848292}
   - component: {fileID: 2106009625400345423}
+  - component: {fileID: 8023992387078658667}
   m_Layer: 0
   m_Name: Pellet_070
   m_TagString: Untagged
@@ -8428,6 +10354,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8023992387078658667
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4364635233089029741}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4367928134799691663
 GameObject:
   m_ObjectHideFlags: 0
@@ -8439,6 +10386,7 @@ GameObject:
   - component: {fileID: 532847935777572896}
   - component: {fileID: 605718975147623238}
   - component: {fileID: 8384499106709978272}
+  - component: {fileID: 1283318865026437224}
   m_Layer: 0
   m_Name: Wall_Border_Upper
   m_TagString: Untagged
@@ -8519,6 +10467,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1283318865026437224
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4367928134799691663}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1057391720164554479, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &4381781889587348068
 GameObject:
   m_ObjectHideFlags: 0
@@ -8530,6 +10500,7 @@ GameObject:
   - component: {fileID: 8604715801433648017}
   - component: {fileID: 4942050451922780519}
   - component: {fileID: 1701271540059928626}
+  - component: {fileID: 7022958012731087180}
   m_Layer: 0
   m_Name: Pellet_010
   m_TagString: Untagged
@@ -8609,6 +10580,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7022958012731087180
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4381781889587348068}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4452793427581773763
 GameObject:
   m_ObjectHideFlags: 0
@@ -8620,6 +10612,7 @@ GameObject:
   - component: {fileID: 5687146288192009991}
   - component: {fileID: 3816763386106314225}
   - component: {fileID: 8411172230446651531}
+  - component: {fileID: 8236228397634503184}
   m_Layer: 0
   m_Name: Pellet_051
   m_TagString: Untagged
@@ -8699,6 +10692,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8236228397634503184
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4452793427581773763}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4484687610047984585
 GameObject:
   m_ObjectHideFlags: 0
@@ -8710,6 +10724,7 @@ GameObject:
   - component: {fileID: 8846336640066863620}
   - component: {fileID: 4192044159553241668}
   - component: {fileID: 4212044864702505044}
+  - component: {fileID: 5456022265327918988}
   m_Layer: 0
   m_Name: Pellet_091
   m_TagString: Untagged
@@ -8789,6 +10804,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5456022265327918988
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4484687610047984585}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4494486587522868589
 GameObject:
   m_ObjectHideFlags: 0
@@ -8800,6 +10836,7 @@ GameObject:
   - component: {fileID: 3007788754611075992}
   - component: {fileID: 8386046181161213694}
   - component: {fileID: 6136130176003806693}
+  - component: {fileID: 1230765163710156858}
   m_Layer: 0
   m_Name: Pellet_006
   m_TagString: Untagged
@@ -8879,6 +10916,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1230765163710156858
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4494486587522868589}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4516840874746516724
 GameObject:
   m_ObjectHideFlags: 0
@@ -8890,6 +10948,7 @@ GameObject:
   - component: {fileID: 2968549207802903932}
   - component: {fileID: 280585220506709753}
   - component: {fileID: 5165834211031654223}
+  - component: {fileID: 3221527204207440764}
   m_Layer: 0
   m_Name: Wall_04
   m_TagString: Untagged
@@ -8970,6 +11029,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &3221527204207440764
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4516840874746516724}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1703963460634180948, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &4600265127858406832
 GameObject:
   m_ObjectHideFlags: 0
@@ -8981,6 +11062,7 @@ GameObject:
   - component: {fileID: 7980411741101293784}
   - component: {fileID: 5262109612462046149}
   - component: {fileID: 7289151894076271802}
+  - component: {fileID: 4798488036484483803}
   m_Layer: 0
   m_Name: Pellet_063
   m_TagString: Untagged
@@ -9060,6 +11142,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4798488036484483803
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4600265127858406832}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4615598353277046757
 GameObject:
   m_ObjectHideFlags: 0
@@ -9071,6 +11174,7 @@ GameObject:
   - component: {fileID: 3251446552516571927}
   - component: {fileID: 1150675388538910934}
   - component: {fileID: 1137153092510094290}
+  - component: {fileID: 6105413389197437275}
   m_Layer: 0
   m_Name: Pellet_041
   m_TagString: Untagged
@@ -9150,6 +11254,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6105413389197437275
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4615598353277046757}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4647474877578542540
 GameObject:
   m_ObjectHideFlags: 0
@@ -9161,6 +11286,7 @@ GameObject:
   - component: {fileID: 1404756994051231836}
   - component: {fileID: 2540909540515837690}
   - component: {fileID: 3339667621622705702}
+  - component: {fileID: 7874729285145580530}
   m_Layer: 0
   m_Name: Pellet_137
   m_TagString: Untagged
@@ -9240,6 +11366,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7874729285145580530
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4647474877578542540}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4690288042366769773
 GameObject:
   m_ObjectHideFlags: 0
@@ -9251,6 +11398,7 @@ GameObject:
   - component: {fileID: 3133781262420723190}
   - component: {fileID: 2139322634787937459}
   - component: {fileID: 5344090804654246275}
+  - component: {fileID: 3671148408062181251}
   m_Layer: 0
   m_Name: Pellet_059
   m_TagString: Untagged
@@ -9330,6 +11478,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3671148408062181251
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4690288042366769773}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4709687435910876625
 GameObject:
   m_ObjectHideFlags: 0
@@ -9341,6 +11510,7 @@ GameObject:
   - component: {fileID: 279649731360914286}
   - component: {fileID: 6048022871408513896}
   - component: {fileID: 8417194713388217218}
+  - component: {fileID: 2970152290468102782}
   m_Layer: 0
   m_Name: Wall_01_Left
   m_TagString: Untagged
@@ -9421,6 +11591,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &2970152290468102782
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4709687435910876625}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1836148088135185891, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &4718954622601542492
 GameObject:
   m_ObjectHideFlags: 0
@@ -9432,6 +11624,7 @@ GameObject:
   - component: {fileID: 8548831629650408577}
   - component: {fileID: 8717520059662896854}
   - component: {fileID: 7254534876832641696}
+  - component: {fileID: 602682029852783761}
   m_Layer: 0
   m_Name: Pellet_039
   m_TagString: Untagged
@@ -9511,6 +11704,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &602682029852783761
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4718954622601542492}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4721911607892636640
 GameObject:
   m_ObjectHideFlags: 0
@@ -9522,6 +11736,7 @@ GameObject:
   - component: {fileID: 980500813321039575}
   - component: {fileID: 778281158776935645}
   - component: {fileID: 8216924408420840566}
+  - component: {fileID: 3181826776293001560}
   m_Layer: 0
   m_Name: Pellet_069
   m_TagString: Untagged
@@ -9601,6 +11816,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3181826776293001560
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4721911607892636640}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4815854390076987233
 GameObject:
   m_ObjectHideFlags: 0
@@ -9612,6 +11848,7 @@ GameObject:
   - component: {fileID: 5595948539466027398}
   - component: {fileID: 2616643327312282762}
   - component: {fileID: 1699878102341172341}
+  - component: {fileID: 1262319099021595786}
   m_Layer: 0
   m_Name: Wall_06_Left
   m_TagString: Untagged
@@ -9692,6 +11929,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1262319099021595786
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4815854390076987233}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8234727536485686072, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &4830794764214983267
 GameObject:
   m_ObjectHideFlags: 0
@@ -9703,6 +11962,7 @@ GameObject:
   - component: {fileID: 8267438832435773783}
   - component: {fileID: 3022253742528065115}
   - component: {fileID: 311797116914389111}
+  - component: {fileID: 1019734280647998627}
   m_Layer: 0
   m_Name: Pellet_107
   m_TagString: Untagged
@@ -9782,6 +12042,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1019734280647998627
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4830794764214983267}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4909147579852170505
 GameObject:
   m_ObjectHideFlags: 0
@@ -9793,6 +12074,7 @@ GameObject:
   - component: {fileID: 4955486842948601598}
   - component: {fileID: 120973016219849600}
   - component: {fileID: 6085467779371361778}
+  - component: {fileID: 6156923395803638791}
   m_Layer: 0
   m_Name: Wall_01_Right
   m_TagString: Untagged
@@ -9873,6 +12155,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &6156923395803638791
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4909147579852170505}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5881242662256249891, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &4913006008890810931
 GameObject:
   m_ObjectHideFlags: 0
@@ -9884,6 +12188,7 @@ GameObject:
   - component: {fileID: 2940200829291391757}
   - component: {fileID: 4476907735764900944}
   - component: {fileID: 8608461520740719428}
+  - component: {fileID: 7431857605310202807}
   m_Layer: 0
   m_Name: Pellet_034
   m_TagString: Untagged
@@ -9963,6 +12268,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7431857605310202807
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4913006008890810931}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &4931257792033535201
 GameObject:
   m_ObjectHideFlags: 0
@@ -9974,6 +12300,7 @@ GameObject:
   - component: {fileID: 4938266682083780414}
   - component: {fileID: 2402527343727799060}
   - component: {fileID: 6050776969012807950}
+  - component: {fileID: 2027502290028858973}
   m_Layer: 0
   m_Name: Wall_07_Left
   m_TagString: Untagged
@@ -10054,6 +12381,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &2027502290028858973
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4931257792033535201}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7947762770673734057, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &4979808305914823781
 GameObject:
   m_ObjectHideFlags: 0
@@ -10065,6 +12414,7 @@ GameObject:
   - component: {fileID: 7144024608705471241}
   - component: {fileID: 8584901166986097741}
   - component: {fileID: 3209990245839667756}
+  - component: {fileID: 3654336775242831285}
   m_Layer: 0
   m_Name: Pellet_152
   m_TagString: Untagged
@@ -10144,6 +12494,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3654336775242831285
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4979808305914823781}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5003753983234000929
 GameObject:
   m_ObjectHideFlags: 0
@@ -10155,6 +12526,7 @@ GameObject:
   - component: {fileID: 9137732983956322326}
   - component: {fileID: 8329817146406727709}
   - component: {fileID: 3762347433986675478}
+  - component: {fileID: 5038973328074945120}
   m_Layer: 0
   m_Name: Pellet_156
   m_TagString: Untagged
@@ -10234,6 +12606,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5038973328074945120
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003753983234000929}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5073956244132714395
 GameObject:
   m_ObjectHideFlags: 0
@@ -10245,6 +12638,7 @@ GameObject:
   - component: {fileID: 1629832473632940775}
   - component: {fileID: 8553908255886236798}
   - component: {fileID: 2091052339840761563}
+  - component: {fileID: 6346427916357893046}
   m_Layer: 0
   m_Name: Pellet_052
   m_TagString: Untagged
@@ -10324,6 +12718,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6346427916357893046
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5073956244132714395}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5136257146421926934
 GameObject:
   m_ObjectHideFlags: 0
@@ -10335,6 +12750,7 @@ GameObject:
   - component: {fileID: 6273055984818159198}
   - component: {fileID: 7291875348811508642}
   - component: {fileID: 5585781481287709385}
+  - component: {fileID: 5811282371148732996}
   m_Layer: 0
   m_Name: Pellet_028
   m_TagString: Untagged
@@ -10414,6 +12830,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5811282371148732996
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5136257146421926934}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5225772007385292606
 GameObject:
   m_ObjectHideFlags: 0
@@ -10425,6 +12862,7 @@ GameObject:
   - component: {fileID: 8257871215878351297}
   - component: {fileID: 208842153833972504}
   - component: {fileID: 2707687021697139282}
+  - component: {fileID: 7514526637842126901}
   m_Layer: 0
   m_Name: Pellet_005
   m_TagString: Untagged
@@ -10504,6 +12942,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7514526637842126901
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5225772007385292606}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5300627431758326285
 GameObject:
   m_ObjectHideFlags: 0
@@ -10515,6 +12974,7 @@ GameObject:
   - component: {fileID: 2874366297397245145}
   - component: {fileID: 3128243085931389665}
   - component: {fileID: 990286274441795596}
+  - component: {fileID: 6206240945458000076}
   m_Layer: 0
   m_Name: Pellet_119
   m_TagString: Untagged
@@ -10594,6 +13054,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6206240945458000076
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5300627431758326285}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5316504740782120815
 GameObject:
   m_ObjectHideFlags: 0
@@ -10605,6 +13086,7 @@ GameObject:
   - component: {fileID: 5833564957482626621}
   - component: {fileID: 5876633328521385817}
   - component: {fileID: 1323398725527594641}
+  - component: {fileID: 8271638259005780920}
   m_Layer: 0
   m_Name: Pellet_105
   m_TagString: Untagged
@@ -10684,6 +13166,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8271638259005780920
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5316504740782120815}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5338434335373692574
 GameObject:
   m_ObjectHideFlags: 0
@@ -10695,6 +13198,7 @@ GameObject:
   - component: {fileID: 8896744196822087114}
   - component: {fileID: 2343077742263596090}
   - component: {fileID: 1991444415622207998}
+  - component: {fileID: 451296310417423265}
   m_Layer: 0
   m_Name: Pellet_086
   m_TagString: Untagged
@@ -10774,6 +13278,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &451296310417423265
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5338434335373692574}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5399872535141261037
 GameObject:
   m_ObjectHideFlags: 0
@@ -10785,6 +13310,7 @@ GameObject:
   - component: {fileID: 3615953233389789780}
   - component: {fileID: 846486180885051870}
   - component: {fileID: 1662828058587103483}
+  - component: {fileID: 959864993284949495}
   m_Layer: 0
   m_Name: Pellet_054
   m_TagString: Untagged
@@ -10864,6 +13390,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &959864993284949495
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5399872535141261037}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5422579715185572394
 GameObject:
   m_ObjectHideFlags: 0
@@ -10875,6 +13422,7 @@ GameObject:
   - component: {fileID: 3930814936711566112}
   - component: {fileID: 112380933808059756}
   - component: {fileID: 8723139346692389398}
+  - component: {fileID: 1358230738390934988}
   m_Layer: 0
   m_Name: Wall_03_Right
   m_TagString: Untagged
@@ -10955,6 +13503,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1358230738390934988
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5422579715185572394}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2615819422582665029, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &5426480430955635188
 GameObject:
   m_ObjectHideFlags: 0
@@ -10966,6 +13536,7 @@ GameObject:
   - component: {fileID: 7901116319985672516}
   - component: {fileID: 7196786210496656612}
   - component: {fileID: 9211737829158549376}
+  - component: {fileID: 18421152702911984}
   m_Layer: 0
   m_Name: Wall_11_Right
   m_TagString: Untagged
@@ -11046,6 +13617,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &18421152702911984
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5426480430955635188}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6976354845693779051, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &5441747574622900013
 GameObject:
   m_ObjectHideFlags: 0
@@ -11057,6 +13650,7 @@ GameObject:
   - component: {fileID: 1900265194452418143}
   - component: {fileID: 4211987474269837454}
   - component: {fileID: 5821749075653931184}
+  - component: {fileID: 9156231923010790650}
   m_Layer: 0
   m_Name: Pellet_120
   m_TagString: Untagged
@@ -11136,6 +13730,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &9156231923010790650
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5441747574622900013}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5468251574290880196
 GameObject:
   m_ObjectHideFlags: 0
@@ -11147,6 +13762,7 @@ GameObject:
   - component: {fileID: 3247302813221813897}
   - component: {fileID: 8541391511764305008}
   - component: {fileID: 5359953843615927404}
+  - component: {fileID: 7359514277674067395}
   m_Layer: 0
   m_Name: Pellet_108
   m_TagString: Untagged
@@ -11226,6 +13842,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7359514277674067395
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5468251574290880196}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5504074568530164349
 GameObject:
   m_ObjectHideFlags: 0
@@ -11237,6 +13874,7 @@ GameObject:
   - component: {fileID: 3323684538760113734}
   - component: {fileID: 2974998092125541830}
   - component: {fileID: 495011570067345381}
+  - component: {fileID: 9212132435211756691}
   m_Layer: 0
   m_Name: Pellet_036
   m_TagString: Untagged
@@ -11316,6 +13954,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &9212132435211756691
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5504074568530164349}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5538094886463375819
 GameObject:
   m_ObjectHideFlags: 0
@@ -11327,6 +13986,7 @@ GameObject:
   - component: {fileID: 8281020767282027513}
   - component: {fileID: 5595862759931963175}
   - component: {fileID: 2535185287043279769}
+  - component: {fileID: 536394998347819695}
   m_Layer: 0
   m_Name: Pellet_072
   m_TagString: Untagged
@@ -11406,6 +14066,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &536394998347819695
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5538094886463375819}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5614534525843088916
 GameObject:
   m_ObjectHideFlags: 0
@@ -11417,6 +14098,7 @@ GameObject:
   - component: {fileID: 3507598088104513211}
   - component: {fileID: 1375202317318429896}
   - component: {fileID: 7608326983077647435}
+  - component: {fileID: 2943329612696010605}
   m_Layer: 0
   m_Name: Pellet_145
   m_TagString: Untagged
@@ -11496,6 +14178,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2943329612696010605
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5614534525843088916}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5658001784769885480
 GameObject:
   m_ObjectHideFlags: 0
@@ -11507,6 +14210,7 @@ GameObject:
   - component: {fileID: 8184468768728557079}
   - component: {fileID: 517017525289984011}
   - component: {fileID: 7517754672763798920}
+  - component: {fileID: 3570503352114241887}
   m_Layer: 0
   m_Name: Pellet_031
   m_TagString: Untagged
@@ -11586,6 +14290,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3570503352114241887
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5658001784769885480}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5699109787091516883
 GameObject:
   m_ObjectHideFlags: 0
@@ -11597,6 +14322,7 @@ GameObject:
   - component: {fileID: 6642211145009661211}
   - component: {fileID: 6404700193495206414}
   - component: {fileID: 4956642453797274707}
+  - component: {fileID: 790058940739533365}
   m_Layer: 0
   m_Name: Pellet_064
   m_TagString: Untagged
@@ -11676,6 +14402,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &790058940739533365
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5699109787091516883}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5714865240694965488
 GameObject:
   m_ObjectHideFlags: 0
@@ -11687,6 +14434,7 @@ GameObject:
   - component: {fileID: 8380742682873315245}
   - component: {fileID: 1430261019435595294}
   - component: {fileID: 4092169073981287924}
+  - component: {fileID: 6741566087290987446}
   m_Layer: 0
   m_Name: Pellet_100
   m_TagString: Untagged
@@ -11766,6 +14514,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6741566087290987446
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5714865240694965488}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5725985202181443790
 GameObject:
   m_ObjectHideFlags: 0
@@ -11777,6 +14546,7 @@ GameObject:
   - component: {fileID: 2636650067346766014}
   - component: {fileID: 4391262824088222837}
   - component: {fileID: 6285841419692702310}
+  - component: {fileID: 5124233622165906607}
   m_Layer: 0
   m_Name: Pellet_076
   m_TagString: Untagged
@@ -11856,6 +14626,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5124233622165906607
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5725985202181443790}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5786323009676241363
 GameObject:
   m_ObjectHideFlags: 0
@@ -11867,6 +14658,7 @@ GameObject:
   - component: {fileID: 2997215954246091793}
   - component: {fileID: 8231584676796247107}
   - component: {fileID: 9011384974994789663}
+  - component: {fileID: 1675965407377486229}
   m_Layer: 0
   m_Name: Pellet_115
   m_TagString: Untagged
@@ -11946,6 +14738,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1675965407377486229
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5786323009676241363}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5851865264485696033
 GameObject:
   m_ObjectHideFlags: 0
@@ -11957,6 +14770,7 @@ GameObject:
   - component: {fileID: 5919340469876950304}
   - component: {fileID: 8847466084101298677}
   - component: {fileID: 7976043144237950216}
+  - component: {fileID: 8524895542848273221}
   m_Layer: 0
   m_Name: Pellet_131
   m_TagString: Untagged
@@ -12036,6 +14850,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8524895542848273221
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5851865264485696033}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5882640030411250255
 GameObject:
   m_ObjectHideFlags: 0
@@ -12047,6 +14882,7 @@ GameObject:
   - component: {fileID: 6221609841981083177}
   - component: {fileID: 6457200099226147225}
   - component: {fileID: 2812875168230899649}
+  - component: {fileID: 4880300967231103022}
   m_Layer: 0
   m_Name: Pellet_017
   m_TagString: Untagged
@@ -12126,6 +14962,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4880300967231103022
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5882640030411250255}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5886101734899259132
 GameObject:
   m_ObjectHideFlags: 0
@@ -12137,6 +14994,7 @@ GameObject:
   - component: {fileID: 6693578823266943952}
   - component: {fileID: 7527480911591299845}
   - component: {fileID: 4793885502870679348}
+  - component: {fileID: 3901152936339073503}
   m_Layer: 0
   m_Name: Pellet_044
   m_TagString: Untagged
@@ -12216,6 +15074,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3901152936339073503
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5886101734899259132}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5917103382150616413
 GameObject:
   m_ObjectHideFlags: 0
@@ -12227,6 +15106,7 @@ GameObject:
   - component: {fileID: 3869987171545496641}
   - component: {fileID: 3015507857604781936}
   - component: {fileID: 9218565303386897477}
+  - component: {fileID: 3680535461298277555}
   m_Layer: 0
   m_Name: Pellet_027
   m_TagString: Untagged
@@ -12306,6 +15186,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3680535461298277555
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5917103382150616413}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &5972047805314941698
 GameObject:
   m_ObjectHideFlags: 0
@@ -12317,8 +15218,9 @@ GameObject:
   - component: {fileID: 2066680592833917487}
   - component: {fileID: 9075950280603465438}
   - component: {fileID: 8368216621188000335}
+  - component: {fileID: 3495970789070989498}
   m_Layer: 0
-  m_Name: Pellet_018
+  m_Name: Power Pellet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12334,7 +15236,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 29.700003, y: 0, z: 29.700003}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3428763409833548005}
@@ -12396,6 +15298,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3495970789070989498
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5972047805314941698}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6071735154936046987
 GameObject:
   m_ObjectHideFlags: 0
@@ -12407,6 +15330,7 @@ GameObject:
   - component: {fileID: 2464828980933645362}
   - component: {fileID: 7870750978594520257}
   - component: {fileID: 7401744700853493175}
+  - component: {fileID: 5643047663522601348}
   m_Layer: 0
   m_Name: Pellet_060
   m_TagString: Untagged
@@ -12486,6 +15410,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5643047663522601348
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6071735154936046987}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6140457108293229134
 GameObject:
   m_ObjectHideFlags: 0
@@ -12497,6 +15442,7 @@ GameObject:
   - component: {fileID: 3708331593616042873}
   - component: {fileID: 4451288157809401442}
   - component: {fileID: 6435212527011726209}
+  - component: {fileID: 3528740002299793458}
   m_Layer: 0
   m_Name: Pellet_138
   m_TagString: Untagged
@@ -12576,6 +15522,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3528740002299793458
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6140457108293229134}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6153671026208432867
 GameObject:
   m_ObjectHideFlags: 0
@@ -12587,6 +15554,7 @@ GameObject:
   - component: {fileID: 7680095758533277203}
   - component: {fileID: 3208572405243617171}
   - component: {fileID: 1229321887059422498}
+  - component: {fileID: 3658862251063720789}
   m_Layer: 0
   m_Name: Pellet_143
   m_TagString: Untagged
@@ -12666,6 +15634,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3658862251063720789
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6153671026208432867}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6173294265376968203
 GameObject:
   m_ObjectHideFlags: 0
@@ -12779,6 +15768,7 @@ GameObject:
   - component: {fileID: 8524180044165708897}
   - component: {fileID: 3170629927225257498}
   - component: {fileID: 1683570055252038645}
+  - component: {fileID: 5312924407849397340}
   m_Layer: 0
   m_Name: Pellet_161
   m_TagString: Untagged
@@ -12858,6 +15848,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5312924407849397340
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6198892604499938625}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6286283096137030291
 GameObject:
   m_ObjectHideFlags: 0
@@ -12869,6 +15880,7 @@ GameObject:
   - component: {fileID: 6974015060195549009}
   - component: {fileID: 7838449568512284051}
   - component: {fileID: 7925750845495882271}
+  - component: {fileID: 3890251845431765588}
   m_Layer: 0
   m_Name: Wall_07_Right
   m_TagString: Untagged
@@ -12949,6 +15961,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &3890251845431765588
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6286283096137030291}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2217918133768712404, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &6342954365061671059
 GameObject:
   m_ObjectHideFlags: 0
@@ -12960,6 +15994,7 @@ GameObject:
   - component: {fileID: 3771015945369255695}
   - component: {fileID: 2837637773560062922}
   - component: {fileID: 6391937696614079590}
+  - component: {fileID: 4520394640210776277}
   m_Layer: 0
   m_Name: Pellet_089
   m_TagString: Untagged
@@ -13039,6 +16074,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4520394640210776277
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6342954365061671059}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6389075624325056719
 GameObject:
   m_ObjectHideFlags: 0
@@ -13050,6 +16106,7 @@ GameObject:
   - component: {fileID: 7328147144408898446}
   - component: {fileID: 6961484807749079968}
   - component: {fileID: 6958206606062479101}
+  - component: {fileID: 3062309212489141129}
   m_Layer: 0
   m_Name: Pellet_155
   m_TagString: Untagged
@@ -13129,6 +16186,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3062309212489141129
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6389075624325056719}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6449369659934466888
 GameObject:
   m_ObjectHideFlags: 0
@@ -13140,6 +16218,7 @@ GameObject:
   - component: {fileID: 2992273619091775680}
   - component: {fileID: 7457926715150980689}
   - component: {fileID: 8496855227550376018}
+  - component: {fileID: 8399365196831831618}
   m_Layer: 0
   m_Name: Pellet_012
   m_TagString: Untagged
@@ -13219,6 +16298,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8399365196831831618
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6449369659934466888}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6458910149522212736
 GameObject:
   m_ObjectHideFlags: 0
@@ -13230,6 +16330,7 @@ GameObject:
   - component: {fileID: 225778409097454078}
   - component: {fileID: 2026300593980136035}
   - component: {fileID: 1939761905214636702}
+  - component: {fileID: 6401829934966186390}
   m_Layer: 0
   m_Name: Pellet_014
   m_TagString: Untagged
@@ -13309,6 +16410,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6401829934966186390
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6458910149522212736}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6537492528294040920
 GameObject:
   m_ObjectHideFlags: 0
@@ -13320,6 +16442,7 @@ GameObject:
   - component: {fileID: 5250559747209874436}
   - component: {fileID: 7526519959732608005}
   - component: {fileID: 1703875252210603935}
+  - component: {fileID: 2908792953554849625}
   m_Layer: 0
   m_Name: Pellet_011
   m_TagString: Untagged
@@ -13399,6 +16522,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2908792953554849625
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6537492528294040920}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6627308395806265271
 GameObject:
   m_ObjectHideFlags: 0
@@ -13410,6 +16554,7 @@ GameObject:
   - component: {fileID: 8578667427219107408}
   - component: {fileID: 6454068563670420251}
   - component: {fileID: 5072501406290062037}
+  - component: {fileID: 6186301406086539013}
   m_Layer: 0
   m_Name: Pellet_055
   m_TagString: Untagged
@@ -13489,6 +16634,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &6186301406086539013
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6627308395806265271}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6668546241697227703
 GameObject:
   m_ObjectHideFlags: 0
@@ -13500,6 +16666,7 @@ GameObject:
   - component: {fileID: 1215022971188052077}
   - component: {fileID: 7524910524332044385}
   - component: {fileID: 2613831302753043637}
+  - component: {fileID: 1920724724739321128}
   m_Layer: 0
   m_Name: Wall_10_Left
   m_TagString: Untagged
@@ -13580,6 +16747,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1920724724739321128
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6668546241697227703}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6088483226571894, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &6700092286351346326
 GameObject:
   m_ObjectHideFlags: 0
@@ -13591,6 +16780,7 @@ GameObject:
   - component: {fileID: 1874304134841934958}
   - component: {fileID: 2208088947837933130}
   - component: {fileID: 8411540215783452271}
+  - component: {fileID: 4984732531832659946}
   m_Layer: 0
   m_Name: Pellet_121
   m_TagString: Untagged
@@ -13670,6 +16860,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4984732531832659946
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6700092286351346326}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6920555675025722982
 GameObject:
   m_ObjectHideFlags: 0
@@ -13681,6 +16892,7 @@ GameObject:
   - component: {fileID: 5036063869372516431}
   - component: {fileID: 475624485124727992}
   - component: {fileID: 6514172548856554712}
+  - component: {fileID: 4007646627358008689}
   m_Layer: 0
   m_Name: Pellet_134
   m_TagString: Untagged
@@ -13760,6 +16972,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4007646627358008689
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6920555675025722982}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &6938428503465494897
 GameObject:
   m_ObjectHideFlags: 0
@@ -13771,6 +17004,7 @@ GameObject:
   - component: {fileID: 5787662494340789822}
   - component: {fileID: 9118827888301457671}
   - component: {fileID: 5039054148543030985}
+  - component: {fileID: 7287225975978910331}
   m_Layer: 0
   m_Name: Pellet_142
   m_TagString: Untagged
@@ -13850,6 +17084,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7287225975978910331
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938428503465494897}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7044620357430617003
 GameObject:
   m_ObjectHideFlags: 0
@@ -13861,6 +17116,7 @@ GameObject:
   - component: {fileID: 1536043353803117394}
   - component: {fileID: 4796761260654385521}
   - component: {fileID: 6349554036059271123}
+  - component: {fileID: 5749747991052835127}
   m_Layer: 0
   m_Name: Pellet_116
   m_TagString: Untagged
@@ -13940,6 +17196,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5749747991052835127
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7044620357430617003}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7154260828910633934
 GameObject:
   m_ObjectHideFlags: 0
@@ -13951,6 +17228,7 @@ GameObject:
   - component: {fileID: 5882210713067844533}
   - component: {fileID: 4996576292556732285}
   - component: {fileID: 2125340889559930886}
+  - component: {fileID: 4465183286397854969}
   m_Layer: 0
   m_Name: Pellet_045
   m_TagString: Untagged
@@ -14030,6 +17308,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4465183286397854969
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7154260828910633934}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7165924234922847749
 GameObject:
   m_ObjectHideFlags: 0
@@ -14041,6 +17340,7 @@ GameObject:
   - component: {fileID: 2614206258339789493}
   - component: {fileID: 3864091324816736865}
   - component: {fileID: 5995654331066968216}
+  - component: {fileID: 8657236353384906715}
   m_Layer: 0
   m_Name: Pellet_109
   m_TagString: Untagged
@@ -14120,6 +17420,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8657236353384906715
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7165924234922847749}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7212949767895013121
 GameObject:
   m_ObjectHideFlags: 0
@@ -14131,6 +17452,7 @@ GameObject:
   - component: {fileID: 8604021681593707546}
   - component: {fileID: 814006549621315219}
   - component: {fileID: 3002172936828986226}
+  - component: {fileID: 7752211755677953290}
   m_Layer: 0
   m_Name: Pellet_111
   m_TagString: Untagged
@@ -14210,6 +17532,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7752211755677953290
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7212949767895013121}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7323126364488204331
 GameObject:
   m_ObjectHideFlags: 0
@@ -14221,6 +17564,7 @@ GameObject:
   - component: {fileID: 4443259448984534267}
   - component: {fileID: 1088010845662130825}
   - component: {fileID: 1128392785675388776}
+  - component: {fileID: 1142701744290560517}
   m_Layer: 0
   m_Name: Pellet_130
   m_TagString: Untagged
@@ -14300,6 +17644,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1142701744290560517
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7323126364488204331}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7327788091897538866
 GameObject:
   m_ObjectHideFlags: 0
@@ -14311,6 +17676,7 @@ GameObject:
   - component: {fileID: 6504189136129676885}
   - component: {fileID: 7740883443242170972}
   - component: {fileID: 5516761568894733008}
+  - component: {fileID: 925723247438858012}
   m_Layer: 0
   m_Name: Pellet_061
   m_TagString: Untagged
@@ -14390,6 +17756,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &925723247438858012
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7327788091897538866}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7342559858173094692
 GameObject:
   m_ObjectHideFlags: 0
@@ -14401,6 +17788,7 @@ GameObject:
   - component: {fileID: 1538544288211324421}
   - component: {fileID: 4549590302503486093}
   - component: {fileID: 4312224839786992189}
+  - component: {fileID: 1923123269893695774}
   m_Layer: 0
   m_Name: Pellet_153
   m_TagString: Untagged
@@ -14480,6 +17868,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1923123269893695774
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7342559858173094692}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7407340900170129788
 GameObject:
   m_ObjectHideFlags: 0
@@ -14491,6 +17900,7 @@ GameObject:
   - component: {fileID: 159628086490784178}
   - component: {fileID: 1798243916177764403}
   - component: {fileID: 5305946870234612455}
+  - component: {fileID: 7218951330172635725}
   m_Layer: 0
   m_Name: Pellet_040
   m_TagString: Untagged
@@ -14570,6 +17980,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7218951330172635725
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7407340900170129788}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7428564178346946186
 GameObject:
   m_ObjectHideFlags: 0
@@ -14581,8 +18012,9 @@ GameObject:
   - component: {fileID: 7086780720432740672}
   - component: {fileID: 5280494046460971270}
   - component: {fileID: 991431098413555029}
+  - component: {fileID: 624805508381227122}
   m_Layer: 0
-  m_Name: Pellet_164
+  m_Name: Power Pellet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14598,7 +18030,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 29.700003, y: 0, z: -29.700003}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3428763409833548005}
@@ -14660,6 +18092,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &624805508381227122
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7428564178346946186}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7467858960582892283
 GameObject:
   m_ObjectHideFlags: 0
@@ -14671,6 +18124,7 @@ GameObject:
   - component: {fileID: 2572318321748555665}
   - component: {fileID: 8611373910769809403}
   - component: {fileID: 6173172629491058519}
+  - component: {fileID: 815205458080716190}
   m_Layer: 0
   m_Name: Pellet_075
   m_TagString: Untagged
@@ -14750,6 +18204,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &815205458080716190
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7467858960582892283}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7534868253164329537
 GameObject:
   m_ObjectHideFlags: 0
@@ -14761,6 +18236,7 @@ GameObject:
   - component: {fileID: 8653687181229384698}
   - component: {fileID: 225490427680174126}
   - component: {fileID: 5950665764185056231}
+  - component: {fileID: 4537523036389001408}
   m_Layer: 0
   m_Name: Pellet_080
   m_TagString: Untagged
@@ -14840,6 +18316,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4537523036389001408
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7534868253164329537}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7542204256495495432
 GameObject:
   m_ObjectHideFlags: 0
@@ -14851,6 +18348,7 @@ GameObject:
   - component: {fileID: 2390549027372666548}
   - component: {fileID: 611317606302972977}
   - component: {fileID: 483778547545916874}
+  - component: {fileID: 4488923946608358544}
   m_Layer: 0
   m_Name: Pellet_053
   m_TagString: Untagged
@@ -14930,6 +18428,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4488923946608358544
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7542204256495495432}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7543203641747746913
 GameObject:
   m_ObjectHideFlags: 0
@@ -14941,6 +18460,7 @@ GameObject:
   - component: {fileID: 9158824499696781826}
   - component: {fileID: 9088117265734930586}
   - component: {fileID: 4574421440355046311}
+  - component: {fileID: 2304502143830480890}
   m_Layer: 0
   m_Name: Pellet_004
   m_TagString: Untagged
@@ -15020,6 +18540,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2304502143830480890
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7543203641747746913}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7570018190275156112
 GameObject:
   m_ObjectHideFlags: 0
@@ -15122,6 +18663,7 @@ GameObject:
   - component: {fileID: 5027965931700496281}
   - component: {fileID: 5048952903272209030}
   - component: {fileID: 5575690452412061750}
+  - component: {fileID: 8999628105867101178}
   m_Layer: 0
   m_Name: Pellet_112
   m_TagString: Untagged
@@ -15201,6 +18743,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8999628105867101178
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7606954324575086216}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7672360888268155655
 GameObject:
   m_ObjectHideFlags: 0
@@ -15212,6 +18775,7 @@ GameObject:
   - component: {fileID: 2434764451269176264}
   - component: {fileID: 8243610162062915676}
   - component: {fileID: 7034182704234963894}
+  - component: {fileID: 1827222136800674648}
   m_Layer: 0
   m_Name: Pellet_114
   m_TagString: Untagged
@@ -15291,6 +18855,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1827222136800674648
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7672360888268155655}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7788441850183237346
 GameObject:
   m_ObjectHideFlags: 0
@@ -15302,6 +18887,7 @@ GameObject:
   - component: {fileID: 695735351255308604}
   - component: {fileID: 8781770643512045096}
   - component: {fileID: 7895419058264688058}
+  - component: {fileID: 1019520921385558955}
   m_Layer: 0
   m_Name: Pellet_068
   m_TagString: Untagged
@@ -15381,6 +18967,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1019520921385558955
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7788441850183237346}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7815162453283242598
 GameObject:
   m_ObjectHideFlags: 0
@@ -15392,6 +18999,7 @@ GameObject:
   - component: {fileID: 4909889582927413473}
   - component: {fileID: 1742999059910732091}
   - component: {fileID: 6798720853073312570}
+  - component: {fileID: 2604712241281269215}
   m_Layer: 0
   m_Name: Pellet_021
   m_TagString: Untagged
@@ -15471,6 +19079,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2604712241281269215
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7815162453283242598}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7871237568226570885
 GameObject:
   m_ObjectHideFlags: 0
@@ -15482,6 +19111,7 @@ GameObject:
   - component: {fileID: 6984044097703146794}
   - component: {fileID: 2051377772226425510}
   - component: {fileID: 1704115020541847406}
+  - component: {fileID: 881232557868833770}
   m_Layer: 0
   m_Name: Pellet_147
   m_TagString: Untagged
@@ -15561,6 +19191,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &881232557868833770
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7871237568226570885}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7873380384325029996
 GameObject:
   m_ObjectHideFlags: 0
@@ -15663,6 +19314,7 @@ GameObject:
   - component: {fileID: 660391810057276887}
   - component: {fileID: 4746519153756031920}
   - component: {fileID: 8589486483301249910}
+  - component: {fileID: 7658350871252169800}
   m_Layer: 0
   m_Name: Pellet_124
   m_TagString: Untagged
@@ -15742,6 +19394,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7658350871252169800
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7904910918517533645}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7922366858645426178
 GameObject:
   m_ObjectHideFlags: 0
@@ -15753,6 +19426,7 @@ GameObject:
   - component: {fileID: 103202677748656819}
   - component: {fileID: 87157092443064205}
   - component: {fileID: 1914356387570978670}
+  - component: {fileID: 4271926422414330286}
   m_Layer: 0
   m_Name: Pellet_085
   m_TagString: Untagged
@@ -15832,6 +19506,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4271926422414330286
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7922366858645426178}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &7947013890246921052
 GameObject:
   m_ObjectHideFlags: 0
@@ -15843,6 +19538,7 @@ GameObject:
   - component: {fileID: 4074432223758392264}
   - component: {fileID: 851919547683308509}
   - component: {fileID: 4782165463215616510}
+  - component: {fileID: 2761745906185697185}
   m_Layer: 0
   m_Name: Wall_05_Right
   m_TagString: Untagged
@@ -15923,6 +19619,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &2761745906185697185
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7947013890246921052}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 321791147507325331, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &7963290837790353808
 GameObject:
   m_ObjectHideFlags: 0
@@ -15934,6 +19652,7 @@ GameObject:
   - component: {fileID: 1639513515241923460}
   - component: {fileID: 8958615732756726520}
   - component: {fileID: 6711961609743404006}
+  - component: {fileID: 5022972046415949132}
   m_Layer: 0
   m_Name: Wall_02_Left
   m_TagString: Untagged
@@ -16014,6 +19733,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &5022972046415949132
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7963290837790353808}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8653699786659970224, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &8038152459458019011
 GameObject:
   m_ObjectHideFlags: 0
@@ -16025,6 +19766,7 @@ GameObject:
   - component: {fileID: 5004764321439357608}
   - component: {fileID: 5652377166225978238}
   - component: {fileID: 3425627017589894812}
+  - component: {fileID: 2067641172498315755}
   m_Layer: 0
   m_Name: Pellet_117
   m_TagString: Untagged
@@ -16104,6 +19846,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2067641172498315755
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8038152459458019011}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8140963957921493701
 GameObject:
   m_ObjectHideFlags: 0
@@ -16115,6 +19878,7 @@ GameObject:
   - component: {fileID: 4166020632559204117}
   - component: {fileID: 9106676351352226295}
   - component: {fileID: 5930489442510920441}
+  - component: {fileID: 7053880683351028666}
   m_Layer: 0
   m_Name: Pellet_141
   m_TagString: Untagged
@@ -16194,6 +19958,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &7053880683351028666
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8140963957921493701}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8168293318742971760
 GameObject:
   m_ObjectHideFlags: 0
@@ -16205,6 +19990,7 @@ GameObject:
   - component: {fileID: 4164872802951226674}
   - component: {fileID: 6897826285335280231}
   - component: {fileID: 1017392135528073797}
+  - component: {fileID: 4968346859728212842}
   m_Layer: 0
   m_Name: Pellet_071
   m_TagString: Untagged
@@ -16284,6 +20070,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4968346859728212842
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8168293318742971760}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8187643545453760066
 GameObject:
   m_ObjectHideFlags: 0
@@ -16295,6 +20102,7 @@ GameObject:
   - component: {fileID: 5362251281420422761}
   - component: {fileID: 4211655177656889219}
   - component: {fileID: 4756298961535175515}
+  - component: {fileID: 1525645616560263552}
   m_Layer: 0
   m_Name: Pellet_025
   m_TagString: Untagged
@@ -16374,6 +20182,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1525645616560263552
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8187643545453760066}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8241576346930992161
 GameObject:
   m_ObjectHideFlags: 0
@@ -16385,6 +20214,7 @@ GameObject:
   - component: {fileID: 3131116377775850632}
   - component: {fileID: 1936239581986032770}
   - component: {fileID: 1170135685778384447}
+  - component: {fileID: 8331484234972779279}
   m_Layer: 0
   m_Name: Pellet_098
   m_TagString: Untagged
@@ -16464,6 +20294,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8331484234972779279
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8241576346930992161}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8344992081657147573
 GameObject:
   m_ObjectHideFlags: 0
@@ -16475,6 +20326,7 @@ GameObject:
   - component: {fileID: 4649459641721097610}
   - component: {fileID: 1151730324933203826}
   - component: {fileID: 3445296835363556890}
+  - component: {fileID: 4714331607138122516}
   m_Layer: 0
   m_Name: Pellet_029
   m_TagString: Untagged
@@ -16554,6 +20406,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4714331607138122516
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8344992081657147573}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8362958935828922801
 GameObject:
   m_ObjectHideFlags: 0
@@ -16565,6 +20438,7 @@ GameObject:
   - component: {fileID: 577430605884778688}
   - component: {fileID: 3397807433862655239}
   - component: {fileID: 5012733075732093750}
+  - component: {fileID: 3456353037239585653}
   m_Layer: 0
   m_Name: Pellet_079
   m_TagString: Untagged
@@ -16644,6 +20518,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3456353037239585653
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8362958935828922801}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8472554471959856198
 GameObject:
   m_ObjectHideFlags: 0
@@ -16655,6 +20550,7 @@ GameObject:
   - component: {fileID: 3777709009217565997}
   - component: {fileID: 8541895949384229176}
   - component: {fileID: 3973896426122468266}
+  - component: {fileID: 2833836345860745628}
   m_Layer: 0
   m_Name: Pellet_158
   m_TagString: Untagged
@@ -16734,6 +20630,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2833836345860745628
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8472554471959856198}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8503050007660072019
 GameObject:
   m_ObjectHideFlags: 0
@@ -16745,6 +20662,7 @@ GameObject:
   - component: {fileID: 4957112816268923315}
   - component: {fileID: 6699215962955148852}
   - component: {fileID: 4348687623396612395}
+  - component: {fileID: 1483139723356427687}
   m_Layer: 0
   m_Name: Pellet_103
   m_TagString: Untagged
@@ -16824,6 +20742,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1483139723356427687
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8503050007660072019}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8587369109318546771
 GameObject:
   m_ObjectHideFlags: 0
@@ -16835,6 +20774,7 @@ GameObject:
   - component: {fileID: 5819988826840316388}
   - component: {fileID: 577143679172830176}
   - component: {fileID: 4273748436868278555}
+  - component: {fileID: 2242967129432617574}
   m_Layer: 0
   m_Name: Pellet_151
   m_TagString: Untagged
@@ -16914,6 +20854,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2242967129432617574
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8587369109318546771}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8661926195222598324
 GameObject:
   m_ObjectHideFlags: 0
@@ -16925,6 +20886,7 @@ GameObject:
   - component: {fileID: 6479065202376322040}
   - component: {fileID: 748764721215387393}
   - component: {fileID: 8618010068677543071}
+  - component: {fileID: 3935043921406883020}
   m_Layer: 0
   m_Name: Pellet_129
   m_TagString: Untagged
@@ -17004,6 +20966,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3935043921406883020
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8661926195222598324}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8713824090581266453
 GameObject:
   m_ObjectHideFlags: 0
@@ -17015,6 +20998,7 @@ GameObject:
   - component: {fileID: 8138702707912340427}
   - component: {fileID: 7503498010386941030}
   - component: {fileID: 734225516234786065}
+  - component: {fileID: 6356664689462347412}
   m_Layer: 0
   m_Name: Wall_05_Left
   m_TagString: Untagged
@@ -17095,6 +21079,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &6356664689462347412
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8713824090581266453}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1084930747380610219, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &8718269266303365713
 GameObject:
   m_ObjectHideFlags: 0
@@ -17106,6 +21112,7 @@ GameObject:
   - component: {fileID: 2575398428639550052}
   - component: {fileID: 6547108193256244230}
   - component: {fileID: 8889113848891537159}
+  - component: {fileID: 4299085324866283919}
   m_Layer: 0
   m_Name: Pellet_104
   m_TagString: Untagged
@@ -17185,6 +21192,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4299085324866283919
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8718269266303365713}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8728520604339887533
 GameObject:
   m_ObjectHideFlags: 0
@@ -17196,6 +21224,7 @@ GameObject:
   - component: {fileID: 319188254632550915}
   - component: {fileID: 3708711654376044655}
   - component: {fileID: 8541404386399111008}
+  - component: {fileID: 5383345689229823125}
   m_Layer: 0
   m_Name: Pellet_097
   m_TagString: Untagged
@@ -17275,6 +21304,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &5383345689229823125
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8728520604339887533}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8731281941932482987
 GameObject:
   m_ObjectHideFlags: 0
@@ -17286,6 +21336,7 @@ GameObject:
   - component: {fileID: 4831484187476255453}
   - component: {fileID: 579371261176814020}
   - component: {fileID: 261563612150677147}
+  - component: {fileID: 232574801327724366}
   m_Layer: 0
   m_Name: Pellet_102
   m_TagString: Untagged
@@ -17365,6 +21416,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &232574801327724366
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731281941932482987}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8805644828810026577
 GameObject:
   m_ObjectHideFlags: 0
@@ -17376,6 +21448,7 @@ GameObject:
   - component: {fileID: 8073120135510136550}
   - component: {fileID: 1661466061466348210}
   - component: {fileID: 4322611075025460193}
+  - component: {fileID: 4934520409348772313}
   m_Layer: 0
   m_Name: Pellet_062
   m_TagString: Untagged
@@ -17455,6 +21528,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &4934520409348772313
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8805644828810026577}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8809066828574408971
 GameObject:
   m_ObjectHideFlags: 0
@@ -17466,6 +21560,7 @@ GameObject:
   - component: {fileID: 6054351711956173907}
   - component: {fileID: 8821204813434872789}
   - component: {fileID: 8988165005855403051}
+  - component: {fileID: 1360821168498546310}
   m_Layer: 0
   m_Name: Pellet_019
   m_TagString: Untagged
@@ -17545,6 +21640,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &1360821168498546310
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8809066828574408971}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &8923756398374071159
 GameObject:
   m_ObjectHideFlags: 0
@@ -17556,6 +21672,7 @@ GameObject:
   - component: {fileID: 8728825123340977674}
   - component: {fileID: 632751461906157926}
   - component: {fileID: 5180559083883776809}
+  - component: {fileID: 6029878653217326363}
   m_Layer: 0
   m_Name: Wall_03_Left
   m_TagString: Untagged
@@ -17636,6 +21753,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &6029878653217326363
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8923756398374071159}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1888471574112112868, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &8975948309768134234
 GameObject:
   m_ObjectHideFlags: 0
@@ -17647,6 +21786,7 @@ GameObject:
   - component: {fileID: 4245863459450877702}
   - component: {fileID: 6503657243000121681}
   - component: {fileID: 2733032381704184964}
+  - component: {fileID: 8718064998048282529}
   m_Layer: 0
   m_Name: Pellet_088
   m_TagString: Untagged
@@ -17726,6 +21866,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &8718064998048282529
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8975948309768134234}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &9019018277028171445
 GameObject:
   m_ObjectHideFlags: 0
@@ -17737,6 +21898,7 @@ GameObject:
   - component: {fileID: 320812964761117767}
   - component: {fileID: 2421995559714122241}
   - component: {fileID: 194040660884758014}
+  - component: {fileID: 575870948035406025}
   m_Layer: 0
   m_Name: Wall_Border_Lower
   m_TagString: Untagged
@@ -17817,6 +21979,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &575870948035406025
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9019018277028171445}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8055476876540640779, guid: 0a57892dee814c94ea96e12547d1e129, type: 3}
 --- !u!1 &9037981221399971362
 GameObject:
   m_ObjectHideFlags: 0
@@ -17828,6 +22012,7 @@ GameObject:
   - component: {fileID: 6536909351541988245}
   - component: {fileID: 4939420725472724255}
   - component: {fileID: 3382507510339352720}
+  - component: {fileID: 2892444195358219018}
   m_Layer: 0
   m_Name: Pellet_123
   m_TagString: Untagged
@@ -17907,6 +22092,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2892444195358219018
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9037981221399971362}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
 --- !u!1 &9208728954629650322
 GameObject:
   m_ObjectHideFlags: 0
@@ -17918,6 +22124,7 @@ GameObject:
   - component: {fileID: 1419825491233532173}
   - component: {fileID: 2323436633851810748}
   - component: {fileID: 4649267359820698011}
+  - component: {fileID: 2473785086742716375}
   m_Layer: 0
   m_Name: Pellet_093
   m_TagString: Untagged
@@ -17997,3 +22204,24 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &2473785086742716375
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208728954629650322}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5374346
+  m_Center: {x: 0, y: 0.43513057, z: 0}
