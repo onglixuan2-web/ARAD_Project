@@ -11,6 +11,7 @@ public class ARPlaceLevel : MonoBehaviour
     [SerializeField] private ARRaycastManager raycastManager;
     bool isPlacing = false;
     bool hasPlaced = false;
+    public GameObject spawnedLevel;
 
     private void OnEnable()
     {
@@ -64,7 +65,7 @@ public class ARPlaceLevel : MonoBehaviour
         {
             Vector3 hitPosePosition = rayHits[0].pose.position;
             Quaternion hitPoseRotation = rayHits[0].pose.rotation;
-            Instantiate(raycastManager.raycastPrefab, hitPosePosition, hitPoseRotation);
+            spawnedLevel = Instantiate(raycastManager.raycastPrefab, hitPosePosition, hitPoseRotation);
             hasPlaced = true;
         }
 
