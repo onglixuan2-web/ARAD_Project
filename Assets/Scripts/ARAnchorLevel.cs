@@ -34,5 +34,7 @@ public class ARAnchorLevel : MonoBehaviour
         {
             confirmButton.SetActive(false);
         }
+
+        GameManager.Instance?.StartGame();
     }
 }

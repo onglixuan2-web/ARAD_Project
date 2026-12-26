@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6894814881085008280}
   - component: {fileID: 7350341351800924249}
   - component: {fileID: 4326712790704815884}
+  - component: {fileID: 8660556611880222390}
   m_Layer: 0
   m_Name: Pellet_081
   m_TagString: Untagged
@@ -112,6 +113,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8660556611880222390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12388227304551149}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &421715457666949467
 GameObject:
   m_ObjectHideFlags: 0
@@ -124,6 +140,7 @@ GameObject:
   - component: {fileID: 3031647419001500195}
   - component: {fileID: 1889649543525110795}
   - component: {fileID: 7947992562339103302}
+  - component: {fileID: 7100830459269495937}
   m_Layer: 0
   m_Name: Pellet_038
   m_TagString: Untagged
@@ -224,6 +241,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7100830459269495937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 421715457666949467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &482285983301018842
 GameObject:
   m_ObjectHideFlags: 0
@@ -236,6 +268,7 @@ GameObject:
   - component: {fileID: 4034704375317904401}
   - component: {fileID: 6684917169365100676}
   - component: {fileID: 3983897600369904952}
+  - component: {fileID: 2952540889897787820}
   m_Layer: 0
   m_Name: Pellet_083
   m_TagString: Untagged
@@ -336,6 +369,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2952540889897787820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 482285983301018842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &557964186898305454
 GameObject:
   m_ObjectHideFlags: 0
@@ -348,6 +396,7 @@ GameObject:
   - component: {fileID: 2801756865437616533}
   - component: {fileID: 8845860593445487853}
   - component: {fileID: 5008694764329954490}
+  - component: {fileID: 9197723562746877361}
   m_Layer: 0
   m_Name: Pellet_015
   m_TagString: Untagged
@@ -448,6 +497,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &9197723562746877361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 557964186898305454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &620501060449834654
 GameObject:
   m_ObjectHideFlags: 0
@@ -460,6 +524,7 @@ GameObject:
   - component: {fileID: 8879602911893897042}
   - component: {fileID: 8601471385587483001}
   - component: {fileID: 921475249185376268}
+  - component: {fileID: 4987381966577856951}
   m_Layer: 0
   m_Name: Pellet_050
   m_TagString: Untagged
@@ -560,6 +625,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4987381966577856951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 620501060449834654}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &648985530869328257
 GameObject:
   m_ObjectHideFlags: 0
@@ -572,6 +652,7 @@ GameObject:
   - component: {fileID: 4241523730657301543}
   - component: {fileID: 8841534511544360022}
   - component: {fileID: 1941087651625817627}
+  - component: {fileID: 8464230466665670153}
   m_Layer: 0
   m_Name: Pellet_003
   m_TagString: Untagged
@@ -672,6 +753,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8464230466665670153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 648985530869328257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &690792992227276911
 GameObject:
   m_ObjectHideFlags: 0
@@ -684,6 +780,7 @@ GameObject:
   - component: {fileID: 4424686457938458976}
   - component: {fileID: 2409918007328539491}
   - component: {fileID: 2034911365501452625}
+  - component: {fileID: 2270600966077888816}
   m_Layer: 0
   m_Name: Pellet_035
   m_TagString: Untagged
@@ -784,6 +881,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2270600966077888816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 690792992227276911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &724033737618115303
 GameObject:
   m_ObjectHideFlags: 0
@@ -796,6 +908,7 @@ GameObject:
   - component: {fileID: 6703930073253427925}
   - component: {fileID: 8591404596595501468}
   - component: {fileID: 844600985584059299}
+  - component: {fileID: 5613286771888810407}
   m_Layer: 0
   m_Name: Pellet_002
   m_TagString: Untagged
@@ -896,6 +1009,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5613286771888810407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724033737618115303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &751680913687417402
 GameObject:
   m_ObjectHideFlags: 0
@@ -908,6 +1036,7 @@ GameObject:
   - component: {fileID: 9068599036503931141}
   - component: {fileID: 3961497634451256441}
   - component: {fileID: 3570002246632181320}
+  - component: {fileID: 7894178445732434840}
   m_Layer: 0
   m_Name: Pellet_127
   m_TagString: Untagged
@@ -1008,6 +1137,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7894178445732434840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 751680913687417402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &778561130525135993
 GameObject:
   m_ObjectHideFlags: 0
@@ -1020,6 +1164,7 @@ GameObject:
   - component: {fileID: 4537097690585238196}
   - component: {fileID: 1089425213229212804}
   - component: {fileID: 5808624748690442061}
+  - component: {fileID: 5180707706182214033}
   m_Layer: 0
   m_Name: Pellet_095
   m_TagString: Untagged
@@ -1120,6 +1265,152 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5180707706182214033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778561130525135993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
+--- !u!1 &840081748306756338
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1067973845747903162}
+  - component: {fileID: 2800871576186269024}
+  - component: {fileID: 9185966323371384092}
+  - component: {fileID: 8413762343649667731}
+  - component: {fileID: 8338728960001444599}
+  m_Layer: 0
+  m_Name: ExitGate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1067973845747903162
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 840081748306756338}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 33.2, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 4.5222}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3428763409833548005}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &2800871576186269024
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 840081748306756338}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &9185966323371384092
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 840081748306756338}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &8413762343649667731
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 840081748306756338}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8338728960001444599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 840081748306756338}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5193c508d9cc7d145a30bb82de8afa91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExitGate
+  gateCollider: {fileID: 8413762343649667731}
+  playerObject: {fileID: 2520316631388600273}
+  gateRenderer: {fileID: 9185966323371384092}
+  lockedColor: {r: 1, g: 0.2, b: 0.2, a: 0.5}
+  unlockedColor: {r: 0.2, g: 1, b: 0.3, a: 0.25}
+  hideVisualWhenUnlocked: 0
 --- !u!1 &884605005477098541
 GameObject:
   m_ObjectHideFlags: 0
@@ -1132,9 +1423,9 @@ GameObject:
   - component: {fileID: 6891581444024719562}
   - component: {fileID: 556707587340392115}
   - component: {fileID: 3701085787992607528}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_GhostHouse
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1246,6 +1537,7 @@ GameObject:
   - component: {fileID: 1524499130372935086}
   - component: {fileID: 7032794341117947779}
   - component: {fileID: 192209448338739366}
+  - component: {fileID: 8297687753201797352}
   m_Layer: 0
   m_Name: Pellet_157
   m_TagString: Untagged
@@ -1346,6 +1638,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8297687753201797352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893388489396779664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &900841501061167606
 GameObject:
   m_ObjectHideFlags: 0
@@ -1358,6 +1665,7 @@ GameObject:
   - component: {fileID: 5511723221149836001}
   - component: {fileID: 477190666139907542}
   - component: {fileID: 4502558712346761347}
+  - component: {fileID: 8953703901114089357}
   m_Layer: 0
   m_Name: Pellet_016
   m_TagString: Untagged
@@ -1458,6 +1766,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8953703901114089357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900841501061167606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &908967999345104086
 GameObject:
   m_ObjectHideFlags: 0
@@ -1470,6 +1793,7 @@ GameObject:
   - component: {fileID: 4493116005924502794}
   - component: {fileID: 8648299161597071433}
   - component: {fileID: 4392275970086316941}
+  - component: {fileID: 6571312058816310701}
   m_Layer: 0
   m_Name: Pellet_048
   m_TagString: Untagged
@@ -1570,6 +1894,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6571312058816310701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 908967999345104086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &926086099102479203
 GameObject:
   m_ObjectHideFlags: 0
@@ -1582,6 +1921,7 @@ GameObject:
   - component: {fileID: 7871133742615966080}
   - component: {fileID: 4271022763094174439}
   - component: {fileID: 7234735593209401741}
+  - component: {fileID: 7213366385530760670}
   m_Layer: 0
   m_Name: Pellet_099
   m_TagString: Untagged
@@ -1682,6 +2022,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7213366385530760670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 926086099102479203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &932680508067490965
 GameObject:
   m_ObjectHideFlags: 0
@@ -1694,9 +2049,9 @@ GameObject:
   - component: {fileID: 1068855187707788522}
   - component: {fileID: 762214558900800532}
   - component: {fileID: 12932891918518533}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_12
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1808,6 +2163,7 @@ GameObject:
   - component: {fileID: 354403973613604169}
   - component: {fileID: 8204747218610547110}
   - component: {fileID: 3100397307609305286}
+  - component: {fileID: 4534142240113018325}
   m_Layer: 0
   m_Name: Pellet_056
   m_TagString: Untagged
@@ -1908,6 +2264,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4534142240113018325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1043889893955397908}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1073609570006128334
 GameObject:
   m_ObjectHideFlags: 0
@@ -1920,6 +2291,7 @@ GameObject:
   - component: {fileID: 8373244112336850886}
   - component: {fileID: 1622080998846316008}
   - component: {fileID: 9210276657313938055}
+  - component: {fileID: 3233605367643906685}
   m_Layer: 0
   m_Name: Pellet_067
   m_TagString: Untagged
@@ -2020,6 +2392,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3233605367643906685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1073609570006128334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1081080015427726267
 GameObject:
   m_ObjectHideFlags: 0
@@ -2032,6 +2419,7 @@ GameObject:
   - component: {fileID: 1179317553172704403}
   - component: {fileID: 1161689888816628162}
   - component: {fileID: 3479781295060699804}
+  - component: {fileID: 8936336069629430752}
   m_Layer: 0
   m_Name: Pellet_078
   m_TagString: Untagged
@@ -2132,6 +2520,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8936336069629430752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081080015427726267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1157509001257652986
 GameObject:
   m_ObjectHideFlags: 0
@@ -2144,6 +2547,7 @@ GameObject:
   - component: {fileID: 5419199575406958227}
   - component: {fileID: 6818188180579564859}
   - component: {fileID: 149436734522298519}
+  - component: {fileID: 9055015110277479952}
   m_Layer: 0
   m_Name: Pellet_030
   m_TagString: Untagged
@@ -2244,6 +2648,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &9055015110277479952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1157509001257652986}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1268631183831903476
 GameObject:
   m_ObjectHideFlags: 0
@@ -2256,6 +2675,7 @@ GameObject:
   - component: {fileID: 4659673890205161306}
   - component: {fileID: 4488232894209093486}
   - component: {fileID: 8036919509598484866}
+  - component: {fileID: 6813450642039312467}
   m_Layer: 0
   m_Name: Pellet_007
   m_TagString: Untagged
@@ -2356,6 +2776,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6813450642039312467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1268631183831903476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1351726477306652031
 GameObject:
   m_ObjectHideFlags: 0
@@ -2368,6 +2803,7 @@ GameObject:
   - component: {fileID: 7247799890006686697}
   - component: {fileID: 7080577126254483330}
   - component: {fileID: 2088325915128077643}
+  - component: {fileID: 3645155199699466667}
   m_Layer: 0
   m_Name: Pellet_024
   m_TagString: Untagged
@@ -2468,6 +2904,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3645155199699466667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351726477306652031}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1444853687694228843
 GameObject:
   m_ObjectHideFlags: 0
@@ -2480,6 +2931,7 @@ GameObject:
   - component: {fileID: 1028812673405264170}
   - component: {fileID: 2769225997236900302}
   - component: {fileID: 5232435270052875971}
+  - component: {fileID: 8531573218321248494}
   m_Layer: 0
   m_Name: Pellet_113
   m_TagString: Untagged
@@ -2580,6 +3032,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8531573218321248494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1444853687694228843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1502722501844935013
 GameObject:
   m_ObjectHideFlags: 0
@@ -2592,6 +3059,7 @@ GameObject:
   - component: {fileID: 8019011030061497230}
   - component: {fileID: 686573144811948901}
   - component: {fileID: 4506890066484455092}
+  - component: {fileID: 542976401075697337}
   m_Layer: 0
   m_Name: Pellet_159
   m_TagString: Untagged
@@ -2692,6 +3160,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &542976401075697337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502722501844935013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1545077570288577715
 GameObject:
   m_ObjectHideFlags: 0
@@ -2704,6 +3187,7 @@ GameObject:
   - component: {fileID: 2164375988366054392}
   - component: {fileID: 7188339820446899060}
   - component: {fileID: 6977957530069946477}
+  - component: {fileID: 6525127261454068425}
   m_Layer: 0
   m_Name: Pellet_163
   m_TagString: Untagged
@@ -2804,6 +3288,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6525127261454068425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1545077570288577715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1574010059391514730
 GameObject:
   m_ObjectHideFlags: 0
@@ -2816,6 +3315,7 @@ GameObject:
   - component: {fileID: 4109735816488089296}
   - component: {fileID: 3803984503938185401}
   - component: {fileID: 1303989415349029218}
+  - component: {fileID: 7381814731989614559}
   m_Layer: 0
   m_Name: Pellet_087
   m_TagString: Untagged
@@ -2916,6 +3416,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7381814731989614559
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1574010059391514730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1589309856197392059
 GameObject:
   m_ObjectHideFlags: 0
@@ -2928,9 +3443,9 @@ GameObject:
   - component: {fileID: 2643071476304900161}
   - component: {fileID: 5514323103763227486}
   - component: {fileID: 7583452731782143981}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_06_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3042,6 +3557,7 @@ GameObject:
   - component: {fileID: 1334288432276646179}
   - component: {fileID: 7021852232191046404}
   - component: {fileID: 1571795183460496447}
+  - component: {fileID: 8231609995903326047}
   m_Layer: 0
   m_Name: Pellet_084
   m_TagString: Untagged
@@ -3142,6 +3658,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8231609995903326047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1648397725607921414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1758158260350131925
 GameObject:
   m_ObjectHideFlags: 0
@@ -3154,9 +3685,9 @@ GameObject:
   - component: {fileID: 1054249840198985107}
   - component: {fileID: 8719811430083183626}
   - component: {fileID: 584336012202416711}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_11_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3358,9 +3889,9 @@ GameObject:
   - component: {fileID: 6321315359320490367}
   - component: {fileID: 3701399768435543596}
   - component: {fileID: 4747541132586479519}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_10_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3472,6 +4003,7 @@ GameObject:
   - component: {fileID: 462252233754713995}
   - component: {fileID: 6910208256551453955}
   - component: {fileID: 7559795369403834170}
+  - component: {fileID: 8510834488321281086}
   m_Layer: 0
   m_Name: Pellet_140
   m_TagString: Untagged
@@ -3572,6 +4104,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8510834488321281086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1864087222849824102}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1887026413432832931
 GameObject:
   m_ObjectHideFlags: 0
@@ -3584,6 +4131,7 @@ GameObject:
   - component: {fileID: 7665428781308311721}
   - component: {fileID: 7768466592371780135}
   - component: {fileID: 2865580401473527697}
+  - component: {fileID: 2663704720504630851}
   m_Layer: 0
   m_Name: Pellet_037
   m_TagString: Untagged
@@ -3684,6 +4232,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2663704720504630851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887026413432832931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &1917473352720602818
 GameObject:
   m_ObjectHideFlags: 0
@@ -3696,6 +4259,7 @@ GameObject:
   - component: {fileID: 9124128174320170348}
   - component: {fileID: 4372277512896900275}
   - component: {fileID: 8323176061194702091}
+  - component: {fileID: 993104203724985265}
   m_Layer: 0
   m_Name: Pellet_126
   m_TagString: Untagged
@@ -3796,6 +4360,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &993104203724985265
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1917473352720602818}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2072045099000409715
 GameObject:
   m_ObjectHideFlags: 0
@@ -3808,6 +4387,7 @@ GameObject:
   - component: {fileID: 7972058957920746355}
   - component: {fileID: 3388578260426457794}
   - component: {fileID: 8186799358328209836}
+  - component: {fileID: 5304428182204691895}
   m_Layer: 0
   m_Name: Pellet_077
   m_TagString: Untagged
@@ -3908,6 +4488,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5304428182204691895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2072045099000409715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2088279594756526873
 GameObject:
   m_ObjectHideFlags: 0
@@ -3920,6 +4515,7 @@ GameObject:
   - component: {fileID: 8507974343623037014}
   - component: {fileID: 7219101339452287393}
   - component: {fileID: 7714811310970002491}
+  - component: {fileID: 808162720039740877}
   m_Layer: 0
   m_Name: Pellet_023
   m_TagString: Untagged
@@ -4020,6 +4616,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &808162720039740877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2088279594756526873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2090278040738025587
 GameObject:
   m_ObjectHideFlags: 0
@@ -4032,6 +4643,7 @@ GameObject:
   - component: {fileID: 4996634920091661037}
   - component: {fileID: 3839496569156547491}
   - component: {fileID: 5228066767209887020}
+  - component: {fileID: 5858016615863757226}
   m_Layer: 0
   m_Name: Pellet_096
   m_TagString: Untagged
@@ -4132,6 +4744,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5858016615863757226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090278040738025587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2106404151101176620
 GameObject:
   m_ObjectHideFlags: 0
@@ -4143,6 +4770,8 @@ GameObject:
   - component: {fileID: 1392468877957040221}
   - component: {fileID: 6416513438042577583}
   - component: {fileID: 4651316111364557680}
+  - component: {fileID: 6303882401734206683}
+  - component: {fileID: 2214111424346478067}
   m_Layer: 0
   m_Name: Ghost_Blinky
   m_TagString: Untagged
@@ -4223,6 +4852,61 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &6303882401734206683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2106404151101176620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5005907fbc7e60e4fba0afc5397a1e04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostController
+  personality: 0
+  player: {fileID: 7528728615880765958}
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  requirePowerModeToCatch: 0
+  permanentlyDefeatOnCatch: 1
+  ghostHouseExit: {fileID: 8085585863291567714}
+  exitReleaseDelay: 0
+  ambushLeadDistance: 0
+  scatterCorner: {fileID: 0}
+  clydeRetreatDistance: 0
+  normalSpeed: 2.5
+  frightenedSpeed: 1.5
+  castRadius: 0.25
+  wallCheckDistance: 0.6
+  catchDistance: 0.45
+  respawnDelay: 3
+  ghostRenderer: {fileID: 4651316111364557680}
+  autoColorByPersonality: 1
+  normalColor: {r: 1, g: 0, b: 0, a: 1}
+  frightenedColor: {r: 0, g: 0, b: 1, a: 1}
+--- !u!135 &2214111424346478067
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2106404151101176620}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 1.206233
+  m_Center: {x: 0, y: 1.1449485, z: -0.00000071525574}
 --- !u!1 &2109773006764058862
 GameObject:
   m_ObjectHideFlags: 0
@@ -4235,6 +4919,7 @@ GameObject:
   - component: {fileID: 1751205237831658077}
   - component: {fileID: 1874548449597990748}
   - component: {fileID: 6991244276957249238}
+  - component: {fileID: 8729551984878024530}
   m_Layer: 0
   m_Name: Pellet_133
   m_TagString: Untagged
@@ -4335,6 +5020,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8729551984878024530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2109773006764058862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2142197662302521374
 GameObject:
   m_ObjectHideFlags: 0
@@ -4347,6 +5047,7 @@ GameObject:
   - component: {fileID: 8903390817570481041}
   - component: {fileID: 6540368851079393964}
   - component: {fileID: 4006271477108637640}
+  - component: {fileID: 9209122872075312487}
   m_Layer: 0
   m_Name: Pellet_160
   m_TagString: Untagged
@@ -4447,6 +5148,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &9209122872075312487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2142197662302521374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2177144252102613871
 GameObject:
   m_ObjectHideFlags: 0
@@ -4458,6 +5174,8 @@ GameObject:
   - component: {fileID: 3704024977839448271}
   - component: {fileID: 1980708637413217121}
   - component: {fileID: 8774768593626949476}
+  - component: {fileID: 6649377327834772168}
+  - component: {fileID: 5152540783850082645}
   m_Layer: 0
   m_Name: Ghost_Clyde
   m_TagString: Untagged
@@ -4538,6 +5256,61 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &6649377327834772168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2177144252102613871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5005907fbc7e60e4fba0afc5397a1e04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostController
+  personality: 3
+  player: {fileID: 7528728615880765958}
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  requirePowerModeToCatch: 0
+  permanentlyDefeatOnCatch: 1
+  ghostHouseExit: {fileID: 8085585863291567714}
+  exitReleaseDelay: 6
+  ambushLeadDistance: 0
+  scatterCorner: {fileID: 0}
+  clydeRetreatDistance: 8
+  normalSpeed: 2.5
+  frightenedSpeed: 1.5
+  castRadius: 0.25
+  wallCheckDistance: 0.6
+  catchDistance: 0.45
+  respawnDelay: 3
+  ghostRenderer: {fileID: 8774768593626949476}
+  autoColorByPersonality: 1
+  normalColor: {r: 1, g: 1, b: 0, a: 1}
+  frightenedColor: {r: 0, g: 0, b: 1, a: 1}
+--- !u!135 &5152540783850082645
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2177144252102613871}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 1.206233
+  m_Center: {x: 0.000000059604645, y: 1.144948, z: 0.000000059604645}
 --- !u!1 &2215589392134608153
 GameObject:
   m_ObjectHideFlags: 0
@@ -4550,9 +5323,9 @@ GameObject:
   - component: {fileID: 5894824985526141290}
   - component: {fileID: 3574103200306431575}
   - component: {fileID: 2339061321954293076}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_08_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4664,6 +5437,7 @@ GameObject:
   - component: {fileID: 8975256414955021817}
   - component: {fileID: 7234164991222897160}
   - component: {fileID: 4819949187048283592}
+  - component: {fileID: 3409834863850441871}
   m_Layer: 0
   m_Name: Pellet_009
   m_TagString: Untagged
@@ -4764,6 +5538,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3409834863850441871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2291316813302114785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2304346062486583025
 GameObject:
   m_ObjectHideFlags: 0
@@ -4776,6 +5565,7 @@ GameObject:
   - component: {fileID: 5770542740889669697}
   - component: {fileID: 3286164197422093323}
   - component: {fileID: 3962177142865654279}
+  - component: {fileID: 1157683844727975666}
   m_Layer: 0
   m_Name: Pellet_033
   m_TagString: Untagged
@@ -4876,6 +5666,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1157683844727975666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2304346062486583025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2327117162612583190
 GameObject:
   m_ObjectHideFlags: 0
@@ -4888,6 +5693,7 @@ GameObject:
   - component: {fileID: 2141075804541521378}
   - component: {fileID: 7188046609204808698}
   - component: {fileID: 6659564525880675305}
+  - component: {fileID: 2205556938693881417}
   m_Layer: 0
   m_Name: Power Pellet
   m_TagString: Untagged
@@ -4988,6 +5794,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2205556938693881417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2327117162612583190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 1
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2434425990993666121
 GameObject:
   m_ObjectHideFlags: 0
@@ -5000,9 +5821,9 @@ GameObject:
   - component: {fileID: 4355218759011746317}
   - component: {fileID: 215613584911036075}
   - component: {fileID: 4951048024253280695}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_02_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5114,6 +5935,7 @@ GameObject:
   - component: {fileID: 7059566037031872220}
   - component: {fileID: 1978958392780733275}
   - component: {fileID: 4402413459181893299}
+  - component: {fileID: 4215426233585405020}
   m_Layer: 0
   m_Name: Pellet_092
   m_TagString: Untagged
@@ -5214,6 +6036,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4215426233585405020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2443314179865750806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2520316631388600273
 GameObject:
   m_ObjectHideFlags: 0
@@ -5230,7 +6067,7 @@ GameObject:
   - component: {fileID: 4844694566921412434}
   m_Layer: 0
   m_Name: PacMan
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5476,6 +6313,7 @@ GameObject:
   - component: {fileID: 7688167040930083007}
   - component: {fileID: 6984601258726697602}
   - component: {fileID: 4972061327618238727}
+  - component: {fileID: 7720165135054785306}
   m_Layer: 0
   m_Name: Pellet_154
   m_TagString: Untagged
@@ -5576,6 +6414,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7720165135054785306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2538842494466766092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2618989893801734941
 GameObject:
   m_ObjectHideFlags: 0
@@ -5588,6 +6441,7 @@ GameObject:
   - component: {fileID: 4189475971821401457}
   - component: {fileID: 6310625200085759324}
   - component: {fileID: 7716728044161630478}
+  - component: {fileID: 8060697313484757921}
   m_Layer: 0
   m_Name: Pellet_073
   m_TagString: Untagged
@@ -5688,6 +6542,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8060697313484757921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2618989893801734941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2660755418018362741
 GameObject:
   m_ObjectHideFlags: 0
@@ -5700,6 +6569,7 @@ GameObject:
   - component: {fileID: 5097930938166177042}
   - component: {fileID: 3089522842773761015}
   - component: {fileID: 441782865047731056}
+  - component: {fileID: 3791548122946889291}
   m_Layer: 0
   m_Name: Pellet_135
   m_TagString: Untagged
@@ -5800,6 +6670,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3791548122946889291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2660755418018362741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2703155419129461121
 GameObject:
   m_ObjectHideFlags: 0
@@ -5812,6 +6697,7 @@ GameObject:
   - component: {fileID: 3905852392333797752}
   - component: {fileID: 387250669351631549}
   - component: {fileID: 3123180361121565890}
+  - component: {fileID: 6880197865990814226}
   m_Layer: 0
   m_Name: Pellet_047
   m_TagString: Untagged
@@ -5912,6 +6798,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6880197865990814226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2703155419129461121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2725143641772612164
 GameObject:
   m_ObjectHideFlags: 0
@@ -5924,6 +6825,7 @@ GameObject:
   - component: {fileID: 7160253112363132177}
   - component: {fileID: 1416009204704384680}
   - component: {fileID: 2441452029086851543}
+  - component: {fileID: 2034747218460436104}
   m_Layer: 0
   m_Name: Pellet_022
   m_TagString: Untagged
@@ -6024,6 +6926,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2034747218460436104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2725143641772612164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2743596112100962707
 GameObject:
   m_ObjectHideFlags: 0
@@ -6036,6 +6953,7 @@ GameObject:
   - component: {fileID: 5244438390787124044}
   - component: {fileID: 6136224987493093061}
   - component: {fileID: 986988756008467509}
+  - component: {fileID: 8676387803268963031}
   m_Layer: 0
   m_Name: Pellet_082
   m_TagString: Untagged
@@ -6136,6 +7054,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8676387803268963031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2743596112100962707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2771494887579079171
 GameObject:
   m_ObjectHideFlags: 0
@@ -6148,6 +7081,7 @@ GameObject:
   - component: {fileID: 7046376890597372418}
   - component: {fileID: 8338467094314740400}
   - component: {fileID: 3289826012826632382}
+  - component: {fileID: 5223741005404016435}
   m_Layer: 0
   m_Name: Pellet_049
   m_TagString: Untagged
@@ -6248,6 +7182,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5223741005404016435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2771494887579079171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2877298971113265474
 GameObject:
   m_ObjectHideFlags: 0
@@ -6260,6 +7209,7 @@ GameObject:
   - component: {fileID: 2040989376042074183}
   - component: {fileID: 8172270224192785366}
   - component: {fileID: 7349820399623416806}
+  - component: {fileID: 6219406714568801917}
   m_Layer: 0
   m_Name: Pellet_146
   m_TagString: Untagged
@@ -6360,6 +7310,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6219406714568801917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2877298971113265474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2945501400877114826
 GameObject:
   m_ObjectHideFlags: 0
@@ -6372,6 +7337,7 @@ GameObject:
   - component: {fileID: 6383565197635164180}
   - component: {fileID: 9024612319814216159}
   - component: {fileID: 2291210795576825659}
+  - component: {fileID: 7517962856488180021}
   m_Layer: 0
   m_Name: Pellet_118
   m_TagString: Untagged
@@ -6472,6 +7438,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7517962856488180021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2945501400877114826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2983177748146144268
 GameObject:
   m_ObjectHideFlags: 0
@@ -6484,6 +7465,7 @@ GameObject:
   - component: {fileID: 6584554784557801332}
   - component: {fileID: 8550119245678352351}
   - component: {fileID: 2796927182490783343}
+  - component: {fileID: 5402633540944900576}
   m_Layer: 0
   m_Name: Pellet_125
   m_TagString: Untagged
@@ -6584,6 +7566,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5402633540944900576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2983177748146144268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &2997230906400574118
 GameObject:
   m_ObjectHideFlags: 0
@@ -6596,6 +7593,7 @@ GameObject:
   - component: {fileID: 3969178667965872006}
   - component: {fileID: 3784515259197379735}
   - component: {fileID: 5599442443088999427}
+  - component: {fileID: 2061597505007035855}
   m_Layer: 0
   m_Name: Pellet_065
   m_TagString: Untagged
@@ -6696,6 +7694,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2061597505007035855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2997230906400574118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3052906210200018191
 GameObject:
   m_ObjectHideFlags: 0
@@ -6708,6 +7721,7 @@ GameObject:
   - component: {fileID: 1638491429037033147}
   - component: {fileID: 8205741965306696773}
   - component: {fileID: 2056201061403308366}
+  - component: {fileID: 6978410229094609121}
   m_Layer: 0
   m_Name: Pellet_066
   m_TagString: Untagged
@@ -6808,6 +7822,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6978410229094609121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3052906210200018191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3062582409522438461
 GameObject:
   m_ObjectHideFlags: 0
@@ -6820,6 +7849,7 @@ GameObject:
   - component: {fileID: 8295912509809950505}
   - component: {fileID: 3458753639684132280}
   - component: {fileID: 4302560760109776427}
+  - component: {fileID: 2346965921190461465}
   m_Layer: 0
   m_Name: Pellet_043
   m_TagString: Untagged
@@ -6920,6 +7950,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2346965921190461465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3062582409522438461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3073880544951675606
 GameObject:
   m_ObjectHideFlags: 0
@@ -6952,7 +7997,9 @@ Transform:
   - {fileID: 1392468877957040221}
   - {fileID: 3704024977839448271}
   - {fileID: 4389488201907622145}
+  - {fileID: 4768237788854500029}
   - {fileID: 7999859965682651216}
+  - {fileID: 8085585863291567714}
   - {fileID: 7528728615880765958}
   - {fileID: 4834753628406016013}
   - {fileID: 9090959989310104289}
@@ -7142,6 +8189,8 @@ Transform:
   - {fileID: 320812964761117767}
   - {fileID: 532847935777572896}
   - {fileID: 7223944984232221092}
+  - {fileID: 8896772501135279030}
+  - {fileID: 1067973845747903162}
   m_Father: {fileID: 4017886239233512223}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3103785819719822764
@@ -7156,6 +8205,7 @@ GameObject:
   - component: {fileID: 383997654062989535}
   - component: {fileID: 1397900388686705414}
   - component: {fileID: 7400634780331330676}
+  - component: {fileID: 579387185743028653}
   m_Layer: 0
   m_Name: Pellet_074
   m_TagString: Untagged
@@ -7256,6 +8306,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &579387185743028653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3103785819719822764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3104185877455343421
 GameObject:
   m_ObjectHideFlags: 0
@@ -7268,6 +8333,7 @@ GameObject:
   - component: {fileID: 6481890039872998338}
   - component: {fileID: 6487963026236213840}
   - component: {fileID: 56474163716786365}
+  - component: {fileID: 3690559662211501777}
   m_Layer: 0
   m_Name: Pellet_132
   m_TagString: Untagged
@@ -7368,6 +8434,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3690559662211501777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104185877455343421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3158832176730279849
 GameObject:
   m_ObjectHideFlags: 0
@@ -7380,6 +8461,7 @@ GameObject:
   - component: {fileID: 779601810245983491}
   - component: {fileID: 4178027064344050226}
   - component: {fileID: 3541209779947554067}
+  - component: {fileID: 6147817592741022083}
   m_Layer: 0
   m_Name: Pellet_032
   m_TagString: Untagged
@@ -7480,6 +8562,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6147817592741022083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3158832176730279849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3243261229607206337
 GameObject:
   m_ObjectHideFlags: 0
@@ -7492,6 +8589,7 @@ GameObject:
   - component: {fileID: 5009780262683646815}
   - component: {fileID: 2865208089613693618}
   - component: {fileID: 1878825996871900950}
+  - component: {fileID: 7069509450516448130}
   m_Layer: 0
   m_Name: Pellet_106
   m_TagString: Untagged
@@ -7592,6 +8690,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7069509450516448130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3243261229607206337}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3249183102000444573
 GameObject:
   m_ObjectHideFlags: 0
@@ -7604,6 +8717,7 @@ GameObject:
   - component: {fileID: 3511606696060532217}
   - component: {fileID: 7781255292464170261}
   - component: {fileID: 1510228367647591344}
+  - component: {fileID: 7197581606248675831}
   m_Layer: 0
   m_Name: Pellet_136
   m_TagString: Untagged
@@ -7704,6 +8818,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7197581606248675831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3249183102000444573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3297833749975402110
 GameObject:
   m_ObjectHideFlags: 0
@@ -7716,6 +8845,7 @@ GameObject:
   - component: {fileID: 2814604121219477216}
   - component: {fileID: 754426394702067697}
   - component: {fileID: 1916653917081784455}
+  - component: {fileID: 8746815829309102602}
   m_Layer: 0
   m_Name: Pellet_144
   m_TagString: Untagged
@@ -7816,6 +8946,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8746815829309102602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3297833749975402110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3554619779514059581
 GameObject:
   m_ObjectHideFlags: 0
@@ -7828,6 +8973,7 @@ GameObject:
   - component: {fileID: 7750825612757238328}
   - component: {fileID: 6084689541270987181}
   - component: {fileID: 3656121011070754413}
+  - component: {fileID: 3659472708568024905}
   m_Layer: 0
   m_Name: Pellet_057
   m_TagString: Untagged
@@ -7928,6 +9074,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3659472708568024905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3554619779514059581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3611043799531121914
 GameObject:
   m_ObjectHideFlags: 0
@@ -8031,6 +9192,7 @@ GameObject:
   - component: {fileID: 6891550169709888009}
   - component: {fileID: 1795137640172825881}
   - component: {fileID: 6238218229320564715}
+  - component: {fileID: 167927843702414874}
   m_Layer: 0
   m_Name: Pellet_150
   m_TagString: Untagged
@@ -8131,6 +9293,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &167927843702414874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3615983395011258175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3621259143292683691
 GameObject:
   m_ObjectHideFlags: 0
@@ -8143,6 +9320,7 @@ GameObject:
   - component: {fileID: 2284709195031679336}
   - component: {fileID: 6225229425854169953}
   - component: {fileID: 3577826819069821427}
+  - component: {fileID: 4116031568288008283}
   m_Layer: 0
   m_Name: Pellet_046
   m_TagString: Untagged
@@ -8243,6 +9421,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4116031568288008283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3621259143292683691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3633987695175239244
 GameObject:
   m_ObjectHideFlags: 0
@@ -8255,6 +9448,7 @@ GameObject:
   - component: {fileID: 3041984588863734321}
   - component: {fileID: 8796223622665684170}
   - component: {fileID: 6280292051383134435}
+  - component: {fileID: 7114211911535294138}
   m_Layer: 0
   m_Name: Pellet_013
   m_TagString: Untagged
@@ -8355,6 +9549,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7114211911535294138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3633987695175239244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3658733056744157095
 GameObject:
   m_ObjectHideFlags: 0
@@ -8367,6 +9576,7 @@ GameObject:
   - component: {fileID: 5171185337135802658}
   - component: {fileID: 5662256187822661395}
   - component: {fileID: 1961008304345336753}
+  - component: {fileID: 4068636869535600138}
   m_Layer: 0
   m_Name: Pellet_110
   m_TagString: Untagged
@@ -8467,6 +9677,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4068636869535600138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3658733056744157095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3679028411991522615
 GameObject:
   m_ObjectHideFlags: 0
@@ -8479,6 +9704,7 @@ GameObject:
   - component: {fileID: 1288891869876513821}
   - component: {fileID: 3885542797618903190}
   - component: {fileID: 8649551649376619065}
+  - component: {fileID: 986742096529603379}
   m_Layer: 0
   m_Name: Pellet_094
   m_TagString: Untagged
@@ -8579,6 +9805,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &986742096529603379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3679028411991522615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3707409136533437805
 GameObject:
   m_ObjectHideFlags: 0
@@ -8591,6 +9832,7 @@ GameObject:
   - component: {fileID: 2213948419194873716}
   - component: {fileID: 1177023566143816480}
   - component: {fileID: 2395938872245574931}
+  - component: {fileID: 5889332029075749818}
   m_Layer: 0
   m_Name: Pellet_026
   m_TagString: Untagged
@@ -8691,6 +9933,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5889332029075749818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3707409136533437805}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3734310975828331691
 GameObject:
   m_ObjectHideFlags: 0
@@ -8703,6 +9960,7 @@ GameObject:
   - component: {fileID: 1854098115924734369}
   - component: {fileID: 937272271994956663}
   - component: {fileID: 6905413515108938113}
+  - component: {fileID: 718182696565175234}
   m_Layer: 0
   m_Name: Pellet_008
   m_TagString: Untagged
@@ -8803,6 +10061,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &718182696565175234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3734310975828331691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3760636451826522063
 GameObject:
   m_ObjectHideFlags: 0
@@ -8815,6 +10088,7 @@ GameObject:
   - component: {fileID: 5324202273955795998}
   - component: {fileID: 618736748519374753}
   - component: {fileID: 3699208098558968253}
+  - component: {fileID: 1917407198913845196}
   m_Layer: 0
   m_Name: Power Pellet
   m_TagString: Untagged
@@ -8915,6 +10189,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1917407198913845196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3760636451826522063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 1
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3790156826797895058
 GameObject:
   m_ObjectHideFlags: 0
@@ -8927,6 +10216,7 @@ GameObject:
   - component: {fileID: 2951977944440329021}
   - component: {fileID: 6562776056586833028}
   - component: {fileID: 2314514964917288532}
+  - component: {fileID: 5335513191820626676}
   m_Layer: 0
   m_Name: Pellet_122
   m_TagString: Untagged
@@ -9027,6 +10317,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5335513191820626676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790156826797895058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3806881681838894747
 GameObject:
   m_ObjectHideFlags: 0
@@ -9039,6 +10344,7 @@ GameObject:
   - component: {fileID: 6856640496114926973}
   - component: {fileID: 3617440774306171957}
   - component: {fileID: 4069809694233343179}
+  - component: {fileID: 6353774586261231560}
   m_Layer: 0
   m_Name: Pellet_090
   m_TagString: Untagged
@@ -9139,6 +10445,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6353774586261231560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3806881681838894747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &3876632500708500269
 GameObject:
   m_ObjectHideFlags: 0
@@ -9151,9 +10472,9 @@ GameObject:
   - component: {fileID: 4740492988223353310}
   - component: {fileID: 5574805562314838937}
   - component: {fileID: 6965401378530590898}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_09
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9265,6 +10586,7 @@ GameObject:
   - component: {fileID: 6248887570243180459}
   - component: {fileID: 4517502298725847137}
   - component: {fileID: 392995890589784564}
+  - component: {fileID: 8909116741785467854}
   m_Layer: 0
   m_Name: Pellet_101
   m_TagString: Untagged
@@ -9365,6 +10687,52 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8909116741785467854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3893371826462728917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
+--- !u!1 &3957431996273724734
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8085585863291567714}
+  m_Layer: 0
+  m_Name: GhostHouseExit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8085585863291567714
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3957431996273724734}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 7.4}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3428763409833548005}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4025760074486279338
 GameObject:
   m_ObjectHideFlags: 0
@@ -9377,6 +10745,7 @@ GameObject:
   - component: {fileID: 3930456016884282283}
   - component: {fileID: 6248060496505031731}
   - component: {fileID: 7939670957564295705}
+  - component: {fileID: 3003977851396564932}
   m_Layer: 0
   m_Name: Pellet_162
   m_TagString: Untagged
@@ -9477,6 +10846,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3003977851396564932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4025760074486279338}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4029326204639451446
 GameObject:
   m_ObjectHideFlags: 0
@@ -9489,6 +10873,7 @@ GameObject:
   - component: {fileID: 1041546292021924996}
   - component: {fileID: 1387884928639372000}
   - component: {fileID: 2220999122022583223}
+  - component: {fileID: 2448789996807008965}
   m_Layer: 0
   m_Name: Pellet_020
   m_TagString: Untagged
@@ -9589,6 +10974,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2448789996807008965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4029326204639451446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4084980107319639278
 GameObject:
   m_ObjectHideFlags: 0
@@ -9601,9 +11001,9 @@ GameObject:
   - component: {fileID: 4512577889720257311}
   - component: {fileID: 597037025593370884}
   - component: {fileID: 8090132893937135446}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_08_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9715,6 +11115,7 @@ GameObject:
   - component: {fileID: 4634378637488081895}
   - component: {fileID: 7123791269068982114}
   - component: {fileID: 4347398994990002687}
+  - component: {fileID: 893267216801845949}
   m_Layer: 0
   m_Name: Pellet_042
   m_TagString: Untagged
@@ -9815,6 +11216,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &893267216801845949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4166833978856324425}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4238083498957842826
 GameObject:
   m_ObjectHideFlags: 0
@@ -9827,6 +11243,7 @@ GameObject:
   - component: {fileID: 2602395366929527356}
   - component: {fileID: 5075556023353073790}
   - component: {fileID: 3273681742010501679}
+  - component: {fileID: 2572544003354940966}
   m_Layer: 0
   m_Name: Pellet_139
   m_TagString: Untagged
@@ -9927,6 +11344,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2572544003354940966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4238083498957842826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4261656703958980591
 GameObject:
   m_ObjectHideFlags: 0
@@ -9939,6 +11371,7 @@ GameObject:
   - component: {fileID: 8255383315691863729}
   - component: {fileID: 4640264062014199246}
   - component: {fileID: 4798997227321654719}
+  - component: {fileID: 4826985330199889185}
   m_Layer: 0
   m_Name: Pellet_149
   m_TagString: Untagged
@@ -10039,6 +11472,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4826985330199889185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4261656703958980591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4265783855827106380
 GameObject:
   m_ObjectHideFlags: 0
@@ -10051,6 +11499,7 @@ GameObject:
   - component: {fileID: 1531952510736115599}
   - component: {fileID: 1264702292320432572}
   - component: {fileID: 6141489485543749924}
+  - component: {fileID: 8199856721681970367}
   m_Layer: 0
   m_Name: Pellet_058
   m_TagString: Untagged
@@ -10151,6 +11600,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8199856721681970367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4265783855827106380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4351788601608774197
 GameObject:
   m_ObjectHideFlags: 0
@@ -10163,6 +11627,7 @@ GameObject:
   - component: {fileID: 7224996515836633914}
   - component: {fileID: 2784900559343711240}
   - component: {fileID: 1207829536342685270}
+  - component: {fileID: 8021210900420522640}
   m_Layer: 0
   m_Name: Pellet_128
   m_TagString: Untagged
@@ -10263,6 +11728,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8021210900420522640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4351788601608774197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4364635233089029741
 GameObject:
   m_ObjectHideFlags: 0
@@ -10275,6 +11755,7 @@ GameObject:
   - component: {fileID: 3069366925504848292}
   - component: {fileID: 2106009625400345423}
   - component: {fileID: 8023992387078658667}
+  - component: {fileID: 7291499532017702508}
   m_Layer: 0
   m_Name: Pellet_070
   m_TagString: Untagged
@@ -10375,6 +11856,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7291499532017702508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4364635233089029741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4367928134799691663
 GameObject:
   m_ObjectHideFlags: 0
@@ -10387,9 +11883,9 @@ GameObject:
   - component: {fileID: 605718975147623238}
   - component: {fileID: 8384499106709978272}
   - component: {fileID: 1283318865026437224}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_Border_Upper
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10501,6 +11997,7 @@ GameObject:
   - component: {fileID: 4942050451922780519}
   - component: {fileID: 1701271540059928626}
   - component: {fileID: 7022958012731087180}
+  - component: {fileID: 2932939718217663637}
   m_Layer: 0
   m_Name: Pellet_010
   m_TagString: Untagged
@@ -10601,6 +12098,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2932939718217663637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4381781889587348068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4452793427581773763
 GameObject:
   m_ObjectHideFlags: 0
@@ -10613,6 +12125,7 @@ GameObject:
   - component: {fileID: 3816763386106314225}
   - component: {fileID: 8411172230446651531}
   - component: {fileID: 8236228397634503184}
+  - component: {fileID: 6227476108724910959}
   m_Layer: 0
   m_Name: Pellet_051
   m_TagString: Untagged
@@ -10713,6 +12226,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6227476108724910959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4452793427581773763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4484687610047984585
 GameObject:
   m_ObjectHideFlags: 0
@@ -10725,6 +12253,7 @@ GameObject:
   - component: {fileID: 4192044159553241668}
   - component: {fileID: 4212044864702505044}
   - component: {fileID: 5456022265327918988}
+  - component: {fileID: 797132319574886738}
   m_Layer: 0
   m_Name: Pellet_091
   m_TagString: Untagged
@@ -10825,6 +12354,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &797132319574886738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4484687610047984585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4494486587522868589
 GameObject:
   m_ObjectHideFlags: 0
@@ -10837,6 +12381,7 @@ GameObject:
   - component: {fileID: 8386046181161213694}
   - component: {fileID: 6136130176003806693}
   - component: {fileID: 1230765163710156858}
+  - component: {fileID: 1152766127822181085}
   m_Layer: 0
   m_Name: Pellet_006
   m_TagString: Untagged
@@ -10937,6 +12482,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1152766127822181085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4494486587522868589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4516840874746516724
 GameObject:
   m_ObjectHideFlags: 0
@@ -10949,9 +12509,9 @@ GameObject:
   - component: {fileID: 280585220506709753}
   - component: {fileID: 5165834211031654223}
   - component: {fileID: 3221527204207440764}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_04
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11063,6 +12623,7 @@ GameObject:
   - component: {fileID: 5262109612462046149}
   - component: {fileID: 7289151894076271802}
   - component: {fileID: 4798488036484483803}
+  - component: {fileID: 2937909385188751201}
   m_Layer: 0
   m_Name: Pellet_063
   m_TagString: Untagged
@@ -11163,6 +12724,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2937909385188751201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4600265127858406832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4615598353277046757
 GameObject:
   m_ObjectHideFlags: 0
@@ -11175,6 +12751,7 @@ GameObject:
   - component: {fileID: 1150675388538910934}
   - component: {fileID: 1137153092510094290}
   - component: {fileID: 6105413389197437275}
+  - component: {fileID: 6655990374593746679}
   m_Layer: 0
   m_Name: Pellet_041
   m_TagString: Untagged
@@ -11275,6 +12852,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6655990374593746679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4615598353277046757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4647474877578542540
 GameObject:
   m_ObjectHideFlags: 0
@@ -11287,6 +12879,7 @@ GameObject:
   - component: {fileID: 2540909540515837690}
   - component: {fileID: 3339667621622705702}
   - component: {fileID: 7874729285145580530}
+  - component: {fileID: 7226452695525988492}
   m_Layer: 0
   m_Name: Pellet_137
   m_TagString: Untagged
@@ -11387,6 +12980,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7226452695525988492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4647474877578542540}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4690288042366769773
 GameObject:
   m_ObjectHideFlags: 0
@@ -11399,6 +13007,7 @@ GameObject:
   - component: {fileID: 2139322634787937459}
   - component: {fileID: 5344090804654246275}
   - component: {fileID: 3671148408062181251}
+  - component: {fileID: 1925314081313398693}
   m_Layer: 0
   m_Name: Pellet_059
   m_TagString: Untagged
@@ -11499,6 +13108,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1925314081313398693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4690288042366769773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4709687435910876625
 GameObject:
   m_ObjectHideFlags: 0
@@ -11511,9 +13135,9 @@ GameObject:
   - component: {fileID: 6048022871408513896}
   - component: {fileID: 8417194713388217218}
   - component: {fileID: 2970152290468102782}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_01_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11625,6 +13249,7 @@ GameObject:
   - component: {fileID: 8717520059662896854}
   - component: {fileID: 7254534876832641696}
   - component: {fileID: 602682029852783761}
+  - component: {fileID: 5794454822347661837}
   m_Layer: 0
   m_Name: Pellet_039
   m_TagString: Untagged
@@ -11725,6 +13350,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5794454822347661837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4718954622601542492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4721911607892636640
 GameObject:
   m_ObjectHideFlags: 0
@@ -11737,6 +13377,7 @@ GameObject:
   - component: {fileID: 778281158776935645}
   - component: {fileID: 8216924408420840566}
   - component: {fileID: 3181826776293001560}
+  - component: {fileID: 6462184452463836679}
   m_Layer: 0
   m_Name: Pellet_069
   m_TagString: Untagged
@@ -11837,6 +13478,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6462184452463836679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4721911607892636640}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4815854390076987233
 GameObject:
   m_ObjectHideFlags: 0
@@ -11849,9 +13505,9 @@ GameObject:
   - component: {fileID: 2616643327312282762}
   - component: {fileID: 1699878102341172341}
   - component: {fileID: 1262319099021595786}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_06_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11963,6 +13619,7 @@ GameObject:
   - component: {fileID: 3022253742528065115}
   - component: {fileID: 311797116914389111}
   - component: {fileID: 1019734280647998627}
+  - component: {fileID: 4125192211821472553}
   m_Layer: 0
   m_Name: Pellet_107
   m_TagString: Untagged
@@ -12063,6 +13720,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4125192211821472553
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4830794764214983267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4909147579852170505
 GameObject:
   m_ObjectHideFlags: 0
@@ -12075,9 +13747,9 @@ GameObject:
   - component: {fileID: 120973016219849600}
   - component: {fileID: 6085467779371361778}
   - component: {fileID: 6156923395803638791}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_01_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -12189,6 +13861,7 @@ GameObject:
   - component: {fileID: 4476907735764900944}
   - component: {fileID: 8608461520740719428}
   - component: {fileID: 7431857605310202807}
+  - component: {fileID: 7623260210418674606}
   m_Layer: 0
   m_Name: Pellet_034
   m_TagString: Untagged
@@ -12289,6 +13962,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7623260210418674606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4913006008890810931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &4931257792033535201
 GameObject:
   m_ObjectHideFlags: 0
@@ -12301,9 +13989,9 @@ GameObject:
   - component: {fileID: 2402527343727799060}
   - component: {fileID: 6050776969012807950}
   - component: {fileID: 2027502290028858973}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_07_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -12415,6 +14103,7 @@ GameObject:
   - component: {fileID: 8584901166986097741}
   - component: {fileID: 3209990245839667756}
   - component: {fileID: 3654336775242831285}
+  - component: {fileID: 743778828391155449}
   m_Layer: 0
   m_Name: Pellet_152
   m_TagString: Untagged
@@ -12515,6 +14204,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &743778828391155449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4979808305914823781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5003753983234000929
 GameObject:
   m_ObjectHideFlags: 0
@@ -12527,6 +14231,7 @@ GameObject:
   - component: {fileID: 8329817146406727709}
   - component: {fileID: 3762347433986675478}
   - component: {fileID: 5038973328074945120}
+  - component: {fileID: 554930705553726078}
   m_Layer: 0
   m_Name: Pellet_156
   m_TagString: Untagged
@@ -12627,6 +14332,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &554930705553726078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003753983234000929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5073956244132714395
 GameObject:
   m_ObjectHideFlags: 0
@@ -12639,6 +14359,7 @@ GameObject:
   - component: {fileID: 8553908255886236798}
   - component: {fileID: 2091052339840761563}
   - component: {fileID: 6346427916357893046}
+  - component: {fileID: 5434160418043647624}
   m_Layer: 0
   m_Name: Pellet_052
   m_TagString: Untagged
@@ -12739,6 +14460,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5434160418043647624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5073956244132714395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5136257146421926934
 GameObject:
   m_ObjectHideFlags: 0
@@ -12751,6 +14487,7 @@ GameObject:
   - component: {fileID: 7291875348811508642}
   - component: {fileID: 5585781481287709385}
   - component: {fileID: 5811282371148732996}
+  - component: {fileID: 6619845150396577021}
   m_Layer: 0
   m_Name: Pellet_028
   m_TagString: Untagged
@@ -12851,6 +14588,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6619845150396577021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5136257146421926934}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5225772007385292606
 GameObject:
   m_ObjectHideFlags: 0
@@ -12863,6 +14615,7 @@ GameObject:
   - component: {fileID: 208842153833972504}
   - component: {fileID: 2707687021697139282}
   - component: {fileID: 7514526637842126901}
+  - component: {fileID: 1259120833806328498}
   m_Layer: 0
   m_Name: Pellet_005
   m_TagString: Untagged
@@ -12963,6 +14716,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1259120833806328498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5225772007385292606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5300627431758326285
 GameObject:
   m_ObjectHideFlags: 0
@@ -12975,6 +14743,7 @@ GameObject:
   - component: {fileID: 3128243085931389665}
   - component: {fileID: 990286274441795596}
   - component: {fileID: 6206240945458000076}
+  - component: {fileID: 7199011182310603176}
   m_Layer: 0
   m_Name: Pellet_119
   m_TagString: Untagged
@@ -13075,6 +14844,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7199011182310603176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5300627431758326285}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5316504740782120815
 GameObject:
   m_ObjectHideFlags: 0
@@ -13087,6 +14871,7 @@ GameObject:
   - component: {fileID: 5876633328521385817}
   - component: {fileID: 1323398725527594641}
   - component: {fileID: 8271638259005780920}
+  - component: {fileID: 1761455750522728061}
   m_Layer: 0
   m_Name: Pellet_105
   m_TagString: Untagged
@@ -13187,6 +14972,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1761455750522728061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5316504740782120815}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5338434335373692574
 GameObject:
   m_ObjectHideFlags: 0
@@ -13199,6 +14999,7 @@ GameObject:
   - component: {fileID: 2343077742263596090}
   - component: {fileID: 1991444415622207998}
   - component: {fileID: 451296310417423265}
+  - component: {fileID: 8776013034950950034}
   m_Layer: 0
   m_Name: Pellet_086
   m_TagString: Untagged
@@ -13299,6 +15100,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8776013034950950034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5338434335373692574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5399872535141261037
 GameObject:
   m_ObjectHideFlags: 0
@@ -13311,6 +15127,7 @@ GameObject:
   - component: {fileID: 846486180885051870}
   - component: {fileID: 1662828058587103483}
   - component: {fileID: 959864993284949495}
+  - component: {fileID: 8209003056900991722}
   m_Layer: 0
   m_Name: Pellet_054
   m_TagString: Untagged
@@ -13411,6 +15228,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8209003056900991722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5399872535141261037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5422579715185572394
 GameObject:
   m_ObjectHideFlags: 0
@@ -13423,9 +15255,9 @@ GameObject:
   - component: {fileID: 112380933808059756}
   - component: {fileID: 8723139346692389398}
   - component: {fileID: 1358230738390934988}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_03_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -13537,9 +15369,9 @@ GameObject:
   - component: {fileID: 7196786210496656612}
   - component: {fileID: 9211737829158549376}
   - component: {fileID: 18421152702911984}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_11_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -13651,6 +15483,7 @@ GameObject:
   - component: {fileID: 4211987474269837454}
   - component: {fileID: 5821749075653931184}
   - component: {fileID: 9156231923010790650}
+  - component: {fileID: 9151045096040756060}
   m_Layer: 0
   m_Name: Pellet_120
   m_TagString: Untagged
@@ -13751,6 +15584,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &9151045096040756060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5441747574622900013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5468251574290880196
 GameObject:
   m_ObjectHideFlags: 0
@@ -13763,6 +15611,7 @@ GameObject:
   - component: {fileID: 8541391511764305008}
   - component: {fileID: 5359953843615927404}
   - component: {fileID: 7359514277674067395}
+  - component: {fileID: 7133360246749546071}
   m_Layer: 0
   m_Name: Pellet_108
   m_TagString: Untagged
@@ -13863,6 +15712,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7133360246749546071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5468251574290880196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5504074568530164349
 GameObject:
   m_ObjectHideFlags: 0
@@ -13875,6 +15739,7 @@ GameObject:
   - component: {fileID: 2974998092125541830}
   - component: {fileID: 495011570067345381}
   - component: {fileID: 9212132435211756691}
+  - component: {fileID: 6509253594768740823}
   m_Layer: 0
   m_Name: Pellet_036
   m_TagString: Untagged
@@ -13975,6 +15840,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6509253594768740823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5504074568530164349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5538094886463375819
 GameObject:
   m_ObjectHideFlags: 0
@@ -13987,6 +15867,7 @@ GameObject:
   - component: {fileID: 5595862759931963175}
   - component: {fileID: 2535185287043279769}
   - component: {fileID: 536394998347819695}
+  - component: {fileID: 5211110525432499961}
   m_Layer: 0
   m_Name: Pellet_072
   m_TagString: Untagged
@@ -14087,6 +15968,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5211110525432499961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5538094886463375819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5614534525843088916
 GameObject:
   m_ObjectHideFlags: 0
@@ -14099,6 +15995,7 @@ GameObject:
   - component: {fileID: 1375202317318429896}
   - component: {fileID: 7608326983077647435}
   - component: {fileID: 2943329612696010605}
+  - component: {fileID: 4682529421867221779}
   m_Layer: 0
   m_Name: Pellet_145
   m_TagString: Untagged
@@ -14199,6 +16096,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4682529421867221779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5614534525843088916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5658001784769885480
 GameObject:
   m_ObjectHideFlags: 0
@@ -14211,6 +16123,7 @@ GameObject:
   - component: {fileID: 517017525289984011}
   - component: {fileID: 7517754672763798920}
   - component: {fileID: 3570503352114241887}
+  - component: {fileID: 5719018506356791530}
   m_Layer: 0
   m_Name: Pellet_031
   m_TagString: Untagged
@@ -14311,6 +16224,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5719018506356791530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5658001784769885480}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5699109787091516883
 GameObject:
   m_ObjectHideFlags: 0
@@ -14323,6 +16251,7 @@ GameObject:
   - component: {fileID: 6404700193495206414}
   - component: {fileID: 4956642453797274707}
   - component: {fileID: 790058940739533365}
+  - component: {fileID: 4946634697736544164}
   m_Layer: 0
   m_Name: Pellet_064
   m_TagString: Untagged
@@ -14423,6 +16352,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4946634697736544164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5699109787091516883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5714865240694965488
 GameObject:
   m_ObjectHideFlags: 0
@@ -14435,6 +16379,7 @@ GameObject:
   - component: {fileID: 1430261019435595294}
   - component: {fileID: 4092169073981287924}
   - component: {fileID: 6741566087290987446}
+  - component: {fileID: 979100908714502923}
   m_Layer: 0
   m_Name: Pellet_100
   m_TagString: Untagged
@@ -14535,6 +16480,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &979100908714502923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5714865240694965488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5725985202181443790
 GameObject:
   m_ObjectHideFlags: 0
@@ -14547,6 +16507,7 @@ GameObject:
   - component: {fileID: 4391262824088222837}
   - component: {fileID: 6285841419692702310}
   - component: {fileID: 5124233622165906607}
+  - component: {fileID: 5893441748755417238}
   m_Layer: 0
   m_Name: Pellet_076
   m_TagString: Untagged
@@ -14647,6 +16608,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5893441748755417238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5725985202181443790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5786323009676241363
 GameObject:
   m_ObjectHideFlags: 0
@@ -14659,6 +16635,7 @@ GameObject:
   - component: {fileID: 8231584676796247107}
   - component: {fileID: 9011384974994789663}
   - component: {fileID: 1675965407377486229}
+  - component: {fileID: 3319909369275956119}
   m_Layer: 0
   m_Name: Pellet_115
   m_TagString: Untagged
@@ -14759,6 +16736,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3319909369275956119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5786323009676241363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5851865264485696033
 GameObject:
   m_ObjectHideFlags: 0
@@ -14771,6 +16763,7 @@ GameObject:
   - component: {fileID: 8847466084101298677}
   - component: {fileID: 7976043144237950216}
   - component: {fileID: 8524895542848273221}
+  - component: {fileID: 6216920522640060955}
   m_Layer: 0
   m_Name: Pellet_131
   m_TagString: Untagged
@@ -14871,6 +16864,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6216920522640060955
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5851865264485696033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5882640030411250255
 GameObject:
   m_ObjectHideFlags: 0
@@ -14883,6 +16891,7 @@ GameObject:
   - component: {fileID: 6457200099226147225}
   - component: {fileID: 2812875168230899649}
   - component: {fileID: 4880300967231103022}
+  - component: {fileID: 4113397525075708623}
   m_Layer: 0
   m_Name: Pellet_017
   m_TagString: Untagged
@@ -14983,6 +16992,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4113397525075708623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5882640030411250255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5886101734899259132
 GameObject:
   m_ObjectHideFlags: 0
@@ -14995,6 +17019,7 @@ GameObject:
   - component: {fileID: 7527480911591299845}
   - component: {fileID: 4793885502870679348}
   - component: {fileID: 3901152936339073503}
+  - component: {fileID: 3524880527213638835}
   m_Layer: 0
   m_Name: Pellet_044
   m_TagString: Untagged
@@ -15095,6 +17120,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3524880527213638835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5886101734899259132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5917103382150616413
 GameObject:
   m_ObjectHideFlags: 0
@@ -15107,6 +17147,7 @@ GameObject:
   - component: {fileID: 3015507857604781936}
   - component: {fileID: 9218565303386897477}
   - component: {fileID: 3680535461298277555}
+  - component: {fileID: 2648759296209063221}
   m_Layer: 0
   m_Name: Pellet_027
   m_TagString: Untagged
@@ -15207,6 +17248,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2648759296209063221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5917103382150616413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &5972047805314941698
 GameObject:
   m_ObjectHideFlags: 0
@@ -15219,6 +17275,7 @@ GameObject:
   - component: {fileID: 9075950280603465438}
   - component: {fileID: 8368216621188000335}
   - component: {fileID: 3495970789070989498}
+  - component: {fileID: 1387806578114147257}
   m_Layer: 0
   m_Name: Power Pellet
   m_TagString: Untagged
@@ -15319,6 +17376,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1387806578114147257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5972047805314941698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 1
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6071735154936046987
 GameObject:
   m_ObjectHideFlags: 0
@@ -15331,6 +17403,7 @@ GameObject:
   - component: {fileID: 7870750978594520257}
   - component: {fileID: 7401744700853493175}
   - component: {fileID: 5643047663522601348}
+  - component: {fileID: 7325231109342573796}
   m_Layer: 0
   m_Name: Pellet_060
   m_TagString: Untagged
@@ -15431,6 +17504,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7325231109342573796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6071735154936046987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6140457108293229134
 GameObject:
   m_ObjectHideFlags: 0
@@ -15443,6 +17531,7 @@ GameObject:
   - component: {fileID: 4451288157809401442}
   - component: {fileID: 6435212527011726209}
   - component: {fileID: 3528740002299793458}
+  - component: {fileID: 1907739840744647742}
   m_Layer: 0
   m_Name: Pellet_138
   m_TagString: Untagged
@@ -15543,6 +17632,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1907739840744647742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6140457108293229134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6153671026208432867
 GameObject:
   m_ObjectHideFlags: 0
@@ -15555,6 +17659,7 @@ GameObject:
   - component: {fileID: 3208572405243617171}
   - component: {fileID: 1229321887059422498}
   - component: {fileID: 3658862251063720789}
+  - component: {fileID: 3135577090669736382}
   m_Layer: 0
   m_Name: Pellet_143
   m_TagString: Untagged
@@ -15655,6 +17760,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3135577090669736382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6153671026208432867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6173294265376968203
 GameObject:
   m_ObjectHideFlags: 0
@@ -15769,6 +17889,7 @@ GameObject:
   - component: {fileID: 3170629927225257498}
   - component: {fileID: 1683570055252038645}
   - component: {fileID: 5312924407849397340}
+  - component: {fileID: 391485900701975792}
   m_Layer: 0
   m_Name: Pellet_161
   m_TagString: Untagged
@@ -15869,6 +17990,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &391485900701975792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6198892604499938625}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6286283096137030291
 GameObject:
   m_ObjectHideFlags: 0
@@ -15881,9 +18017,9 @@ GameObject:
   - component: {fileID: 7838449568512284051}
   - component: {fileID: 7925750845495882271}
   - component: {fileID: 3890251845431765588}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_07_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15995,6 +18131,7 @@ GameObject:
   - component: {fileID: 2837637773560062922}
   - component: {fileID: 6391937696614079590}
   - component: {fileID: 4520394640210776277}
+  - component: {fileID: 1378846141258539646}
   m_Layer: 0
   m_Name: Pellet_089
   m_TagString: Untagged
@@ -16095,6 +18232,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1378846141258539646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6342954365061671059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6389075624325056719
 GameObject:
   m_ObjectHideFlags: 0
@@ -16107,6 +18259,7 @@ GameObject:
   - component: {fileID: 6961484807749079968}
   - component: {fileID: 6958206606062479101}
   - component: {fileID: 3062309212489141129}
+  - component: {fileID: 9050736826862351380}
   m_Layer: 0
   m_Name: Pellet_155
   m_TagString: Untagged
@@ -16207,6 +18360,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &9050736826862351380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6389075624325056719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6449369659934466888
 GameObject:
   m_ObjectHideFlags: 0
@@ -16219,6 +18387,7 @@ GameObject:
   - component: {fileID: 7457926715150980689}
   - component: {fileID: 8496855227550376018}
   - component: {fileID: 8399365196831831618}
+  - component: {fileID: 1367944131216612374}
   m_Layer: 0
   m_Name: Pellet_012
   m_TagString: Untagged
@@ -16319,6 +18488,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1367944131216612374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6449369659934466888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6458910149522212736
 GameObject:
   m_ObjectHideFlags: 0
@@ -16331,6 +18515,7 @@ GameObject:
   - component: {fileID: 2026300593980136035}
   - component: {fileID: 1939761905214636702}
   - component: {fileID: 6401829934966186390}
+  - component: {fileID: 4508144316073034038}
   m_Layer: 0
   m_Name: Pellet_014
   m_TagString: Untagged
@@ -16431,6 +18616,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4508144316073034038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6458910149522212736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6537492528294040920
 GameObject:
   m_ObjectHideFlags: 0
@@ -16443,6 +18643,7 @@ GameObject:
   - component: {fileID: 7526519959732608005}
   - component: {fileID: 1703875252210603935}
   - component: {fileID: 2908792953554849625}
+  - component: {fileID: 6721153565053063837}
   m_Layer: 0
   m_Name: Pellet_011
   m_TagString: Untagged
@@ -16543,6 +18744,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6721153565053063837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6537492528294040920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6627308395806265271
 GameObject:
   m_ObjectHideFlags: 0
@@ -16555,6 +18771,7 @@ GameObject:
   - component: {fileID: 6454068563670420251}
   - component: {fileID: 5072501406290062037}
   - component: {fileID: 6186301406086539013}
+  - component: {fileID: 2987721239209376059}
   m_Layer: 0
   m_Name: Pellet_055
   m_TagString: Untagged
@@ -16655,6 +18872,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2987721239209376059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6627308395806265271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6668546241697227703
 GameObject:
   m_ObjectHideFlags: 0
@@ -16667,9 +18899,9 @@ GameObject:
   - component: {fileID: 7524910524332044385}
   - component: {fileID: 2613831302753043637}
   - component: {fileID: 1920724724739321128}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_10_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16781,6 +19013,7 @@ GameObject:
   - component: {fileID: 2208088947837933130}
   - component: {fileID: 8411540215783452271}
   - component: {fileID: 4984732531832659946}
+  - component: {fileID: 8280162340501590347}
   m_Layer: 0
   m_Name: Pellet_121
   m_TagString: Untagged
@@ -16881,6 +19114,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8280162340501590347
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6700092286351346326}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6920555675025722982
 GameObject:
   m_ObjectHideFlags: 0
@@ -16893,6 +19141,7 @@ GameObject:
   - component: {fileID: 475624485124727992}
   - component: {fileID: 6514172548856554712}
   - component: {fileID: 4007646627358008689}
+  - component: {fileID: 9065435239784127039}
   m_Layer: 0
   m_Name: Pellet_134
   m_TagString: Untagged
@@ -16993,6 +19242,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &9065435239784127039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6920555675025722982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &6938428503465494897
 GameObject:
   m_ObjectHideFlags: 0
@@ -17005,6 +19269,7 @@ GameObject:
   - component: {fileID: 9118827888301457671}
   - component: {fileID: 5039054148543030985}
   - component: {fileID: 7287225975978910331}
+  - component: {fileID: 4341281451092788927}
   m_Layer: 0
   m_Name: Pellet_142
   m_TagString: Untagged
@@ -17105,6 +19370,152 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4341281451092788927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6938428503465494897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
+--- !u!1 &7021517730710651652
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8896772501135279030}
+  - component: {fileID: 843077750505967982}
+  - component: {fileID: 773391758370827558}
+  - component: {fileID: 8609961005382249610}
+  - component: {fileID: 4536578016332513227}
+  m_Layer: 0
+  m_Name: ExitGate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8896772501135279030
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7021517730710651652}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -32.72, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 4.5222}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3428763409833548005}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &843077750505967982
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7021517730710651652}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &773391758370827558
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7021517730710651652}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &8609961005382249610
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7021517730710651652}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &4536578016332513227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7021517730710651652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5193c508d9cc7d145a30bb82de8afa91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExitGate
+  gateCollider: {fileID: 8609961005382249610}
+  playerObject: {fileID: 2520316631388600273}
+  gateRenderer: {fileID: 773391758370827558}
+  lockedColor: {r: 1, g: 0.2, b: 0.2, a: 0.5}
+  unlockedColor: {r: 0.2, g: 1, b: 0.3, a: 0.25}
+  hideVisualWhenUnlocked: 0
 --- !u!1 &7044620357430617003
 GameObject:
   m_ObjectHideFlags: 0
@@ -17117,6 +19528,7 @@ GameObject:
   - component: {fileID: 4796761260654385521}
   - component: {fileID: 6349554036059271123}
   - component: {fileID: 5749747991052835127}
+  - component: {fileID: 7877981428559999639}
   m_Layer: 0
   m_Name: Pellet_116
   m_TagString: Untagged
@@ -17217,6 +19629,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7877981428559999639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7044620357430617003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7154260828910633934
 GameObject:
   m_ObjectHideFlags: 0
@@ -17229,6 +19656,7 @@ GameObject:
   - component: {fileID: 4996576292556732285}
   - component: {fileID: 2125340889559930886}
   - component: {fileID: 4465183286397854969}
+  - component: {fileID: 4911309125485553844}
   m_Layer: 0
   m_Name: Pellet_045
   m_TagString: Untagged
@@ -17329,6 +19757,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4911309125485553844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7154260828910633934}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7165924234922847749
 GameObject:
   m_ObjectHideFlags: 0
@@ -17341,6 +19784,7 @@ GameObject:
   - component: {fileID: 3864091324816736865}
   - component: {fileID: 5995654331066968216}
   - component: {fileID: 8657236353384906715}
+  - component: {fileID: 7970922079020516223}
   m_Layer: 0
   m_Name: Pellet_109
   m_TagString: Untagged
@@ -17441,6 +19885,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7970922079020516223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7165924234922847749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7212949767895013121
 GameObject:
   m_ObjectHideFlags: 0
@@ -17453,6 +19912,7 @@ GameObject:
   - component: {fileID: 814006549621315219}
   - component: {fileID: 3002172936828986226}
   - component: {fileID: 7752211755677953290}
+  - component: {fileID: 4432377851707349272}
   m_Layer: 0
   m_Name: Pellet_111
   m_TagString: Untagged
@@ -17553,6 +20013,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4432377851707349272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7212949767895013121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7323126364488204331
 GameObject:
   m_ObjectHideFlags: 0
@@ -17565,6 +20040,7 @@ GameObject:
   - component: {fileID: 1088010845662130825}
   - component: {fileID: 1128392785675388776}
   - component: {fileID: 1142701744290560517}
+  - component: {fileID: 8720045321381393478}
   m_Layer: 0
   m_Name: Pellet_130
   m_TagString: Untagged
@@ -17665,6 +20141,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8720045321381393478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7323126364488204331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7327788091897538866
 GameObject:
   m_ObjectHideFlags: 0
@@ -17677,6 +20168,7 @@ GameObject:
   - component: {fileID: 7740883443242170972}
   - component: {fileID: 5516761568894733008}
   - component: {fileID: 925723247438858012}
+  - component: {fileID: 4635487036997825150}
   m_Layer: 0
   m_Name: Pellet_061
   m_TagString: Untagged
@@ -17777,6 +20269,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4635487036997825150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7327788091897538866}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7342559858173094692
 GameObject:
   m_ObjectHideFlags: 0
@@ -17789,6 +20296,7 @@ GameObject:
   - component: {fileID: 4549590302503486093}
   - component: {fileID: 4312224839786992189}
   - component: {fileID: 1923123269893695774}
+  - component: {fileID: 229543098825307323}
   m_Layer: 0
   m_Name: Pellet_153
   m_TagString: Untagged
@@ -17889,6 +20397,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &229543098825307323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7342559858173094692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7407340900170129788
 GameObject:
   m_ObjectHideFlags: 0
@@ -17901,6 +20424,7 @@ GameObject:
   - component: {fileID: 1798243916177764403}
   - component: {fileID: 5305946870234612455}
   - component: {fileID: 7218951330172635725}
+  - component: {fileID: 5915916570289982512}
   m_Layer: 0
   m_Name: Pellet_040
   m_TagString: Untagged
@@ -18001,6 +20525,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5915916570289982512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7407340900170129788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7428564178346946186
 GameObject:
   m_ObjectHideFlags: 0
@@ -18013,6 +20552,7 @@ GameObject:
   - component: {fileID: 5280494046460971270}
   - component: {fileID: 991431098413555029}
   - component: {fileID: 624805508381227122}
+  - component: {fileID: 4980526529372417308}
   m_Layer: 0
   m_Name: Power Pellet
   m_TagString: Untagged
@@ -18113,6 +20653,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4980526529372417308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7428564178346946186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 1
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7467858960582892283
 GameObject:
   m_ObjectHideFlags: 0
@@ -18125,6 +20680,7 @@ GameObject:
   - component: {fileID: 8611373910769809403}
   - component: {fileID: 6173172629491058519}
   - component: {fileID: 815205458080716190}
+  - component: {fileID: 7220354628409654323}
   m_Layer: 0
   m_Name: Pellet_075
   m_TagString: Untagged
@@ -18225,6 +20781,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7220354628409654323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7467858960582892283}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7534868253164329537
 GameObject:
   m_ObjectHideFlags: 0
@@ -18237,6 +20808,7 @@ GameObject:
   - component: {fileID: 225490427680174126}
   - component: {fileID: 5950665764185056231}
   - component: {fileID: 4537523036389001408}
+  - component: {fileID: 7969615148716564024}
   m_Layer: 0
   m_Name: Pellet_080
   m_TagString: Untagged
@@ -18337,6 +20909,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7969615148716564024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7534868253164329537}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7542204256495495432
 GameObject:
   m_ObjectHideFlags: 0
@@ -18349,6 +20936,7 @@ GameObject:
   - component: {fileID: 611317606302972977}
   - component: {fileID: 483778547545916874}
   - component: {fileID: 4488923946608358544}
+  - component: {fileID: 7829338017142519625}
   m_Layer: 0
   m_Name: Pellet_053
   m_TagString: Untagged
@@ -18449,6 +21037,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7829338017142519625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7542204256495495432}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7543203641747746913
 GameObject:
   m_ObjectHideFlags: 0
@@ -18461,6 +21064,7 @@ GameObject:
   - component: {fileID: 9088117265734930586}
   - component: {fileID: 4574421440355046311}
   - component: {fileID: 2304502143830480890}
+  - component: {fileID: 7532658022601663976}
   m_Layer: 0
   m_Name: Pellet_004
   m_TagString: Untagged
@@ -18561,6 +21165,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7532658022601663976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7543203641747746913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7570018190275156112
 GameObject:
   m_ObjectHideFlags: 0
@@ -18572,6 +21191,8 @@ GameObject:
   - component: {fileID: 4389488201907622145}
   - component: {fileID: 4986729996079476908}
   - component: {fileID: 6870960914614500543}
+  - component: {fileID: 3120462114400039052}
+  - component: {fileID: 7401736565055451353}
   m_Layer: 0
   m_Name: Ghost_Inky
   m_TagString: Untagged
@@ -18652,6 +21273,61 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &3120462114400039052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7570018190275156112}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5005907fbc7e60e4fba0afc5397a1e04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostController
+  personality: 2
+  player: {fileID: 7528728615880765958}
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  requirePowerModeToCatch: 0
+  permanentlyDefeatOnCatch: 1
+  ghostHouseExit: {fileID: 8085585863291567714}
+  exitReleaseDelay: 4
+  ambushLeadDistance: 0
+  scatterCorner: {fileID: 2634610861476552462}
+  clydeRetreatDistance: 0
+  normalSpeed: 2.5
+  frightenedSpeed: 1.5
+  castRadius: 0.25
+  wallCheckDistance: 0.6
+  catchDistance: 0.45
+  respawnDelay: 3
+  ghostRenderer: {fileID: 6870960914614500543}
+  autoColorByPersonality: 1
+  normalColor: {r: 0, g: 1, b: 1, a: 1}
+  frightenedColor: {r: 0, g: 0, b: 1, a: 1}
+--- !u!135 &7401736565055451353
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7570018190275156112}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 1.206233
+  m_Center: {x: 0.00000011920929, y: 1.144948, z: 0}
 --- !u!1 &7606954324575086216
 GameObject:
   m_ObjectHideFlags: 0
@@ -18664,6 +21340,7 @@ GameObject:
   - component: {fileID: 5048952903272209030}
   - component: {fileID: 5575690452412061750}
   - component: {fileID: 8999628105867101178}
+  - component: {fileID: 3221601250979085446}
   m_Layer: 0
   m_Name: Pellet_112
   m_TagString: Untagged
@@ -18764,6 +21441,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3221601250979085446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7606954324575086216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7672360888268155655
 GameObject:
   m_ObjectHideFlags: 0
@@ -18776,6 +21468,7 @@ GameObject:
   - component: {fileID: 8243610162062915676}
   - component: {fileID: 7034182704234963894}
   - component: {fileID: 1827222136800674648}
+  - component: {fileID: 5340912160007918918}
   m_Layer: 0
   m_Name: Pellet_114
   m_TagString: Untagged
@@ -18876,6 +21569,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5340912160007918918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7672360888268155655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7788441850183237346
 GameObject:
   m_ObjectHideFlags: 0
@@ -18888,6 +21596,7 @@ GameObject:
   - component: {fileID: 8781770643512045096}
   - component: {fileID: 7895419058264688058}
   - component: {fileID: 1019520921385558955}
+  - component: {fileID: 3464924364337948994}
   m_Layer: 0
   m_Name: Pellet_068
   m_TagString: Untagged
@@ -18988,6 +21697,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3464924364337948994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7788441850183237346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7815162453283242598
 GameObject:
   m_ObjectHideFlags: 0
@@ -19000,6 +21724,7 @@ GameObject:
   - component: {fileID: 1742999059910732091}
   - component: {fileID: 6798720853073312570}
   - component: {fileID: 2604712241281269215}
+  - component: {fileID: 6051317134539359704}
   m_Layer: 0
   m_Name: Pellet_021
   m_TagString: Untagged
@@ -19100,6 +21825,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6051317134539359704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7815162453283242598}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7871237568226570885
 GameObject:
   m_ObjectHideFlags: 0
@@ -19112,6 +21852,7 @@ GameObject:
   - component: {fileID: 2051377772226425510}
   - component: {fileID: 1704115020541847406}
   - component: {fileID: 881232557868833770}
+  - component: {fileID: 7068047809725921730}
   m_Layer: 0
   m_Name: Pellet_147
   m_TagString: Untagged
@@ -19212,6 +21953,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &7068047809725921730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7871237568226570885}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7873380384325029996
 GameObject:
   m_ObjectHideFlags: 0
@@ -19315,6 +22071,7 @@ GameObject:
   - component: {fileID: 4746519153756031920}
   - component: {fileID: 8589486483301249910}
   - component: {fileID: 7658350871252169800}
+  - component: {fileID: 2065535599929478756}
   m_Layer: 0
   m_Name: Pellet_124
   m_TagString: Untagged
@@ -19415,6 +22172,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &2065535599929478756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7904910918517533645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7922366858645426178
 GameObject:
   m_ObjectHideFlags: 0
@@ -19427,6 +22199,7 @@ GameObject:
   - component: {fileID: 87157092443064205}
   - component: {fileID: 1914356387570978670}
   - component: {fileID: 4271926422414330286}
+  - component: {fileID: 4863931781751836914}
   m_Layer: 0
   m_Name: Pellet_085
   m_TagString: Untagged
@@ -19527,6 +22300,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4863931781751836914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7922366858645426178}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &7947013890246921052
 GameObject:
   m_ObjectHideFlags: 0
@@ -19539,9 +22327,9 @@ GameObject:
   - component: {fileID: 851919547683308509}
   - component: {fileID: 4782165463215616510}
   - component: {fileID: 2761745906185697185}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_05_Right
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19653,9 +22441,9 @@ GameObject:
   - component: {fileID: 8958615732756726520}
   - component: {fileID: 6711961609743404006}
   - component: {fileID: 5022972046415949132}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_02_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19767,6 +22555,7 @@ GameObject:
   - component: {fileID: 5652377166225978238}
   - component: {fileID: 3425627017589894812}
   - component: {fileID: 2067641172498315755}
+  - component: {fileID: 1091980615844044645}
   m_Layer: 0
   m_Name: Pellet_117
   m_TagString: Untagged
@@ -19867,6 +22656,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1091980615844044645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8038152459458019011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8140963957921493701
 GameObject:
   m_ObjectHideFlags: 0
@@ -19879,6 +22683,7 @@ GameObject:
   - component: {fileID: 9106676351352226295}
   - component: {fileID: 5930489442510920441}
   - component: {fileID: 7053880683351028666}
+  - component: {fileID: 5556768938912079115}
   m_Layer: 0
   m_Name: Pellet_141
   m_TagString: Untagged
@@ -19979,6 +22784,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5556768938912079115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8140963957921493701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8168293318742971760
 GameObject:
   m_ObjectHideFlags: 0
@@ -19991,6 +22811,7 @@ GameObject:
   - component: {fileID: 6897826285335280231}
   - component: {fileID: 1017392135528073797}
   - component: {fileID: 4968346859728212842}
+  - component: {fileID: 1622994824613414240}
   m_Layer: 0
   m_Name: Pellet_071
   m_TagString: Untagged
@@ -20091,6 +22912,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1622994824613414240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8168293318742971760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8187643545453760066
 GameObject:
   m_ObjectHideFlags: 0
@@ -20103,6 +22939,7 @@ GameObject:
   - component: {fileID: 4211655177656889219}
   - component: {fileID: 4756298961535175515}
   - component: {fileID: 1525645616560263552}
+  - component: {fileID: 8005644416350192589}
   m_Layer: 0
   m_Name: Pellet_025
   m_TagString: Untagged
@@ -20203,6 +23040,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8005644416350192589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8187643545453760066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8241576346930992161
 GameObject:
   m_ObjectHideFlags: 0
@@ -20215,6 +23067,7 @@ GameObject:
   - component: {fileID: 1936239581986032770}
   - component: {fileID: 1170135685778384447}
   - component: {fileID: 8331484234972779279}
+  - component: {fileID: 8489723418221232414}
   m_Layer: 0
   m_Name: Pellet_098
   m_TagString: Untagged
@@ -20315,6 +23168,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8489723418221232414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8241576346930992161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8344992081657147573
 GameObject:
   m_ObjectHideFlags: 0
@@ -20327,6 +23195,7 @@ GameObject:
   - component: {fileID: 1151730324933203826}
   - component: {fileID: 3445296835363556890}
   - component: {fileID: 4714331607138122516}
+  - component: {fileID: 8595799701990651440}
   m_Layer: 0
   m_Name: Pellet_029
   m_TagString: Untagged
@@ -20427,6 +23296,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8595799701990651440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8344992081657147573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8362958935828922801
 GameObject:
   m_ObjectHideFlags: 0
@@ -20439,6 +23323,7 @@ GameObject:
   - component: {fileID: 3397807433862655239}
   - component: {fileID: 5012733075732093750}
   - component: {fileID: 3456353037239585653}
+  - component: {fileID: 6814833328205757606}
   m_Layer: 0
   m_Name: Pellet_079
   m_TagString: Untagged
@@ -20539,6 +23424,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6814833328205757606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8362958935828922801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8472554471959856198
 GameObject:
   m_ObjectHideFlags: 0
@@ -20551,6 +23451,7 @@ GameObject:
   - component: {fileID: 8541895949384229176}
   - component: {fileID: 3973896426122468266}
   - component: {fileID: 2833836345860745628}
+  - component: {fileID: 8146916058974872520}
   m_Layer: 0
   m_Name: Pellet_158
   m_TagString: Untagged
@@ -20651,6 +23552,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8146916058974872520
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8472554471959856198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8503050007660072019
 GameObject:
   m_ObjectHideFlags: 0
@@ -20663,6 +23579,7 @@ GameObject:
   - component: {fileID: 6699215962955148852}
   - component: {fileID: 4348687623396612395}
   - component: {fileID: 1483139723356427687}
+  - component: {fileID: 8914452744288268025}
   m_Layer: 0
   m_Name: Pellet_103
   m_TagString: Untagged
@@ -20763,6 +23680,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &8914452744288268025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8503050007660072019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8587369109318546771
 GameObject:
   m_ObjectHideFlags: 0
@@ -20775,6 +23707,7 @@ GameObject:
   - component: {fileID: 577143679172830176}
   - component: {fileID: 4273748436868278555}
   - component: {fileID: 2242967129432617574}
+  - component: {fileID: 5382397742019224896}
   m_Layer: 0
   m_Name: Pellet_151
   m_TagString: Untagged
@@ -20875,6 +23808,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5382397742019224896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8587369109318546771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8661926195222598324
 GameObject:
   m_ObjectHideFlags: 0
@@ -20887,6 +23835,7 @@ GameObject:
   - component: {fileID: 748764721215387393}
   - component: {fileID: 8618010068677543071}
   - component: {fileID: 3935043921406883020}
+  - component: {fileID: 6308398933533235090}
   m_Layer: 0
   m_Name: Pellet_129
   m_TagString: Untagged
@@ -20987,6 +23936,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6308398933533235090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8661926195222598324}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8713824090581266453
 GameObject:
   m_ObjectHideFlags: 0
@@ -20999,9 +23963,9 @@ GameObject:
   - component: {fileID: 7503498010386941030}
   - component: {fileID: 734225516234786065}
   - component: {fileID: 6356664689462347412}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_05_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21113,6 +24077,7 @@ GameObject:
   - component: {fileID: 6547108193256244230}
   - component: {fileID: 8889113848891537159}
   - component: {fileID: 4299085324866283919}
+  - component: {fileID: 4769631973208726791}
   m_Layer: 0
   m_Name: Pellet_104
   m_TagString: Untagged
@@ -21213,6 +24178,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &4769631973208726791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8718269266303365713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8728520604339887533
 GameObject:
   m_ObjectHideFlags: 0
@@ -21225,6 +24205,7 @@ GameObject:
   - component: {fileID: 3708711654376044655}
   - component: {fileID: 8541404386399111008}
   - component: {fileID: 5383345689229823125}
+  - component: {fileID: 6915947077282124158}
   m_Layer: 0
   m_Name: Pellet_097
   m_TagString: Untagged
@@ -21325,6 +24306,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6915947077282124158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8728520604339887533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8731281941932482987
 GameObject:
   m_ObjectHideFlags: 0
@@ -21337,6 +24333,7 @@ GameObject:
   - component: {fileID: 579371261176814020}
   - component: {fileID: 261563612150677147}
   - component: {fileID: 232574801327724366}
+  - component: {fileID: 6776613472561126965}
   m_Layer: 0
   m_Name: Pellet_102
   m_TagString: Untagged
@@ -21437,6 +24434,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6776613472561126965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731281941932482987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8805644828810026577
 GameObject:
   m_ObjectHideFlags: 0
@@ -21449,6 +24461,7 @@ GameObject:
   - component: {fileID: 1661466061466348210}
   - component: {fileID: 4322611075025460193}
   - component: {fileID: 4934520409348772313}
+  - component: {fileID: 6897158220222171613}
   m_Layer: 0
   m_Name: Pellet_062
   m_TagString: Untagged
@@ -21549,6 +24562,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &6897158220222171613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8805644828810026577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8809066828574408971
 GameObject:
   m_ObjectHideFlags: 0
@@ -21561,6 +24589,7 @@ GameObject:
   - component: {fileID: 8821204813434872789}
   - component: {fileID: 8988165005855403051}
   - component: {fileID: 1360821168498546310}
+  - component: {fileID: 3295492174777463233}
   m_Layer: 0
   m_Name: Pellet_019
   m_TagString: Untagged
@@ -21661,6 +24690,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &3295492174777463233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8809066828574408971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &8923756398374071159
 GameObject:
   m_ObjectHideFlags: 0
@@ -21673,9 +24717,9 @@ GameObject:
   - component: {fileID: 632751461906157926}
   - component: {fileID: 5180559083883776809}
   - component: {fileID: 6029878653217326363}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_03_Left
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21787,6 +24831,7 @@ GameObject:
   - component: {fileID: 6503657243000121681}
   - component: {fileID: 2733032381704184964}
   - component: {fileID: 8718064998048282529}
+  - component: {fileID: 5607125344440377742}
   m_Layer: 0
   m_Name: Pellet_088
   m_TagString: Untagged
@@ -21887,6 +24932,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5607125344440377742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8975948309768134234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &9019018277028171445
 GameObject:
   m_ObjectHideFlags: 0
@@ -21899,9 +24959,9 @@ GameObject:
   - component: {fileID: 2421995559714122241}
   - component: {fileID: 194040660884758014}
   - component: {fileID: 575870948035406025}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wall_Border_Lower
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22013,6 +25073,7 @@ GameObject:
   - component: {fileID: 4939420725472724255}
   - component: {fileID: 3382507510339352720}
   - component: {fileID: 2892444195358219018}
+  - component: {fileID: 1651866257828376643}
   m_Layer: 0
   m_Name: Pellet_123
   m_TagString: Untagged
@@ -22113,6 +25174,21 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &1651866257828376643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9037981221399971362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
 --- !u!1 &9208728954629650322
 GameObject:
   m_ObjectHideFlags: 0
@@ -22125,6 +25201,7 @@ GameObject:
   - component: {fileID: 2323436633851810748}
   - component: {fileID: 4649267359820698011}
   - component: {fileID: 2473785086742716375}
+  - component: {fileID: 5305059453632261903}
   m_Layer: 0
   m_Name: Pellet_093
   m_TagString: Untagged
@@ -22225,3 +25302,151 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5374346
   m_Center: {x: 0, y: 0.43513057, z: 0}
+--- !u!114 &5305059453632261903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208728954629650322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 788f3e336393d244987175712ac2898d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pellet
+  isPowerPellet: 0
+  normalPoints: 10
+  powerPoints: 50
+--- !u!1001 &5018864294204890454
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3428763409833548005}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -17.286
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.43260002
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      propertyPath: m_Name
+      value: Ghost_Pinky
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8036104839757064069}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6548841265933485484}
+  m_SourcePrefab: {fileID: 100100000, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+--- !u!4 &4768237788854500029 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+  m_PrefabInstance: {fileID: 5018864294204890454}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5289477409688805383 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+  m_PrefabInstance: {fileID: 5018864294204890454}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8036104839757064069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5289477409688805383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5005907fbc7e60e4fba0afc5397a1e04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostController
+  personality: 1
+  player: {fileID: 7528728615880765958}
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  requirePowerModeToCatch: 0
+  permanentlyDefeatOnCatch: 1
+  ghostHouseExit: {fileID: 8085585863291567714}
+  exitReleaseDelay: 2
+  ambushLeadDistance: 4
+  scatterCorner: {fileID: 0}
+  clydeRetreatDistance: 0
+  normalSpeed: 2.5
+  frightenedSpeed: 1.5
+  castRadius: 0.25
+  wallCheckDistance: 0.6
+  catchDistance: 0.45
+  respawnDelay: 3
+  ghostRenderer: {fileID: 5937718885013504466}
+  autoColorByPersonality: 1
+  normalColor: {r: 1, g: 0, b: 1, a: 1}
+  frightenedColor: {r: 0, g: 0, b: 1, a: 1}
+--- !u!135 &6548841265933485484
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5289477409688805383}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 1.206233
+  m_Center: {x: 0.00000011920929, y: 1.144948, z: -0.000000029802322}
+--- !u!23 &5937718885013504466 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: 25683bd653d4a70479e3b3d2722773b7, type: 3}
+  m_PrefabInstance: {fileID: 5018864294204890454}
+  m_PrefabAsset: {fileID: 0}
